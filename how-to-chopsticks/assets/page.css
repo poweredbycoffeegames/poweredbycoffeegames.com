@@ -1,0 +1,184 @@
+/* How To Chopsticks' page: look B, the page as a lacquered bento box, its parts the compartments (owner, 2026-10-31:
+   "B for the website"). The game's font and colours; nothing moves unless tapped. */
+@font-face { font-family: 'M PLUS Rounded 1c'; font-weight: 500; font-display: swap; src: url(fonts/m-plus-rounded-1c-latin-500-normal.woff2) format('woff2'); }
+@font-face { font-family: 'M PLUS Rounded 1c'; font-weight: 800; font-display: swap; src: url(fonts/m-plus-rounded-1c-latin-800-normal.woff2) format('woff2'); }
+:root { --ink: #2a1b2e; --lacquer: #c0392b; --rim: #e0573f; --edge: #1a0b0e; --accent: #ff8a3d; --blush: #ffc3d0; --soft: #5b4f63; --line: 3px solid var(--ink); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: 'M PLUS Rounded 1c', system-ui, sans-serif; font-weight: 500; color: var(--ink); line-height: 1.55; font-size: 17px;
+  background: #2b1418 radial-gradient(circle at 20% 10%, #4a2128, #2b1418 60%); }
+img, video { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { font-weight: 800; line-height: 1.15; margin: 0; }
+a { color: inherit; overflow-wrap: anywhere; }
+
+/* The top bar */
+.top { display: flex; align-items: center; gap: 18px; padding: 14px 20px; max-width: 1080px; margin: 0 auto; color: #fff; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; text-decoration: none; }
+.brand img { width: 42px; height: 42px; border-radius: 12px; border: 3px solid #fff; }
+.top nav { display: flex; gap: 16px; margin-left: auto; font-size: 15px; }
+.top nav a { text-decoration: none; padding: 6px 2px; white-space: nowrap; }
+.top nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.soon { font-size: 14px; font-weight: 800; background: #ffcf5a; color: var(--ink); border-radius: 999px; padding: 6px 14px; white-space: nowrap; }
+
+/* The bento box and its compartments */
+main { max-width: 1080px; margin: 12px auto 0; padding: 14px; background: var(--lacquer); border: 4px solid var(--edge); border-radius: 34px;
+  box-shadow: inset 0 0 0 6px var(--rim), 0 16px 0 rgba(0, 0, 0, 0.3); display: grid; grid-template-columns: 1fr 1fr; gap: 12px; position: relative; }
+main > section { background: #fff6e6; border: 4px solid var(--edge); border-radius: 22px; box-shadow: inset 0 -6px 0 rgba(42, 27, 46, 0.06); position: relative; scroll-margin-top: 16px; }
+/* A pair of chopsticks resting on the box's lid, as long as a real pair is beside a bento box (most of its width), their
+   lacquered ends to the left, tapering to their tips (owner, 2026-11-01: "resize the chopsticks to its relative size"). */
+.chopsticks-rest { position: absolute; left: 7%; width: 86%; top: -30px; height: auto; aspect-ratio: 1000 / 56; z-index: 3; pointer-events: none; }
+
+/* The hero */
+.hero { grid-column: 1 / -1; display: grid; grid-template-columns: 1.05fr 1fr; gap: 28px; align-items: center; padding: 28px 28px 34px; background: #fff0f2 !important; }
+.hero h1 { font-size: 60px; letter-spacing: -0.5px; }
+.lede { font-size: 21px; margin: 14px 0 22px; max-width: 30ch; }
+.soon-chip { display: inline-block; margin: 0; background: #fff; border: var(--line); border-radius: 999px; padding: 10px 20px; font-weight: 800; font-size: 18px; box-shadow: 0 5px 0 rgba(42, 27, 46, 0.12); }
+/* The stores' own badges, Google's and Apple's artwork as they give it, the same height side by side (owner, 2026-11-01: "I
+   want to have the Icons there instead, with a Android and Iphone link"); their pages are live once the game is out. */
+.stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0; }
+.stores a { display: block; line-height: 0; }
+.stores img { height: 54px; width: auto; }
+.tag { margin: 16px 0 0; font-size: 15px; color: var(--soft); }
+.hero-art { position: relative; height: 440px; }
+.phone { position: absolute; right: 70px; top: 0; width: 230px; border: 9px solid var(--ink); border-radius: 36px; overflow: hidden; transform: rotate(4deg); box-shadow: 0 14px 0 rgba(42, 27, 46, 0.16); background: #000; }
+.hero-kid { position: absolute; left: 10px; bottom: -6px; width: 160px; transform: rotate(-4deg); filter: drop-shadow(0 8px 0 rgba(42, 27, 46, 0.14)); }
+.bubble { position: absolute; left: 4px; top: 30px; background: #fff; border: var(--line); border-radius: 22px; padding: 10px 16px; font-weight: 800; font-size: 18px; }
+.bubble::after { content: ''; position: absolute; left: 46px; bottom: -14px; width: 20px; height: 20px; background: #fff; border-right: var(--line); border-bottom: var(--line); transform: rotate(45deg); }
+
+/* The parts */
+.block { padding: 30px 28px; }
+.block h2 { display: inline-block; background: var(--ink); color: #fff; border-radius: 14px; padding: 6px 16px; font-size: 26px; transform: rotate(-1.5deg); margin-bottom: 10px; }
+.sub { margin: 0 0 20px; color: var(--soft); font-size: 17px; }
+#play, #meet, #places, #collect, #see, #parents { grid-column: 1 / -1; }
+#meet { background: #f1f8ea; }
+#places { background: #eaf4fb; }
+#see { background: #fdeef3; }
+#parents { background: #f6f1e7; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: step; }
+.step { text-align: center; }
+.step .pic { height: 150px; display: flex; align-items: center; justify-content: center; border-radius: 22px; background: var(--blush); border: var(--line); margin-bottom: 12px; overflow: hidden; }
+.step .pic img { max-height: 130px; width: auto; }
+.step .pic img.bite { height: 96px; }
+.step h3 { font-size: 22px; }
+.step h3::before { counter-increment: step; content: counter(step); display: inline-grid; place-items: center; width: 32px; height: 32px; margin-right: 8px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 17px; border: var(--line); vertical-align: 2px; }
+.step p { margin: 6px 0 0; }
+.cast { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.who { border: var(--line); border-radius: 22px; background: #fff; padding: 14px; text-align: center; }
+.who .pic { height: 170px; display: flex; align-items: flex-end; justify-content: center; }
+.who .pic img { max-height: 170px; width: auto; }
+.who h3 { font-size: 20px; margin-top: 8px; }
+.who p { margin: 4px 0 0; font-size: 15px; }
+.places { display: flex; flex-wrap: wrap; gap: 14px 12px; }
+.place { width: 84px; text-align: center; font-size: 13px; font-weight: 800; line-height: 1.2; }
+.place img { width: 76px; height: 76px; border-radius: 50%; border: var(--line); margin: 0 auto 6px; background: #fff; }
+/* Collect, hyped (owner, 2026-11-01: "Our collect section feels underwhelming. let's hype it up a lot more"): the
+   compartment in the game's gold, its counts big, the game's own tier colours (Your Inventory's shelves), the things bigger
+   and tilted as if just won, each shelf ending on how many more there are; still nothing moves. */
+#collect { background: #fff4d6 radial-gradient(circle at 85% 0%, #ffe39b 0, rgba(255, 227, 155, 0) 45%); }
+#collect h2 { font-size: 34px; background: var(--accent); box-shadow: 0 5px 0 var(--ink); border: var(--line); transform: rotate(-2deg); }
+.hype { font-size: 19px; color: var(--ink); max-width: 60ch; }
+.tally { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 4px 0 16px; }
+.tally div { background: #fff; border: var(--line); border-radius: 18px; padding: 10px 8px 12px; text-align: center; box-shadow: 0 5px 0 rgba(42, 27, 46, 0.14); }
+.tally b { display: block; font-weight: 800; font-size: 44px; line-height: 1; color: var(--accent); text-shadow: 0 3px 0 var(--ink); -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; }
+.tally span { display: block; margin-top: 6px; font-weight: 800; font-size: 15px; }
+.tiers { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }
+.tiers span { border: var(--line); border-radius: 999px; padding: 3px 14px; font-weight: 800; font-size: 14px; }
+.t-common { background: #c4ecb8; }
+.t-uncommon { background: #c2e2ff; }
+.t-rare { background: #ddd2ff; }
+.t-legendary { background: #ffe39b; }
+.t-enigmatic { background: linear-gradient(120deg, #2f2557, #5a3d9a 60%, #2f6f8f); color: #fff; }
+.shelf { padding: 14px 0; border-top: 2px dashed rgba(42, 27, 46, 0.25); }
+.shelf:first-of-type { border-top: 0; }
+.shelf h3 { font-size: 21px; margin-bottom: 10px; }
+.shelf .row { display: flex; gap: 16px; align-items: flex-end; flex-wrap: wrap; }
+.row .sticks { height: 150px; width: auto; filter: drop-shadow(0 6px 0 rgba(42, 27, 46, 0.18)); }
+.row .card { height: 160px; width: auto; filter: drop-shadow(0 6px 0 rgba(42, 27, 46, 0.18)); }
+.row .card:nth-child(odd), .row .sticks:nth-child(odd) { transform: rotate(-3deg); }
+.row .card:nth-child(even), .row .sticks:nth-child(even) { transform: rotate(2deg); }
+.row .clap { width: 84px; height: 84px; background: #fff; border: var(--line); border-radius: 18px; padding: 8px; box-shadow: 0 5px 0 rgba(42, 27, 46, 0.14); }
+.row .hand { width: 96px; height: 96px; background: #fff; border: var(--line); border-radius: 18px; padding: 5px; object-fit: contain; box-shadow: 0 5px 0 rgba(42, 27, 46, 0.14); }
+.more { align-self: center; display: grid; place-items: center; min-width: 96px; min-height: 64px; padding: 8px 14px; border: 3px dashed var(--ink); border-radius: 18px; background: rgba(255, 255, 255, 0.6); font-weight: 800; font-size: 18px; white-space: nowrap; }
+.many { margin: 14px 0 0; text-align: center; font-weight: 800; font-size: 28px; color: var(--ink); }
+/* The opening (owner, 2026-11-14: "I want to add our opening of the chopsticks to be in our site as well"): a pair
+   bought in Your Inventory and opened by finger, recorded from the game in real time, by the chopsticks' shelf, framed
+   as Watch's video is. On a wide screen beside the shelves, the shelves under it ending at its side; on a phone under
+   the pairs. */
+.opening { margin: 0; }
+.opening figcaption { text-align: center; text-wrap: balance; font-weight: 800; line-height: 1.25; margin-bottom: 8px; }
+.opening video { width: 100%; aspect-ratio: 9 / 16; border: 7px solid var(--ink); border-radius: 26px; background: #000; object-fit: cover; }
+@media (min-width: 761px) {
+  /* Its words level with the shelf's heading (pulled up by the heading's line and margin: 21px x 1.15 + 10px). */
+  .opens .opening { float: right; width: 200px; margin: -34px 0 12px 28px; }
+  .opens ~ .shelf { display: flow-root; }
+}
+.screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: start; }
+.screens figure { margin: 0; }
+.screens video { width: 100%; aspect-ratio: 9 / 16; border: 7px solid var(--ink); border-radius: 26px; background: #000; object-fit: cover; }
+.screens img { width: 100%; border-radius: 18px; }
+.screens figcaption { text-align: center; text-wrap: balance; font-weight: 800; margin-top: 8px; }
+.qa { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 28px; }
+.qa h3 { font-size: 18px; }
+.qa p { margin: 4px 0 0; }
+
+/* The privacy policy and the terms (owner, 2026-11-01: "make our Terms and Privacy pages to look and feel like what we
+   currently have for our game"): the same top, box and foot, the words in one compartment. */
+.policy { grid-column: 1 / -1; padding: 34px 40px 40px; }
+.policy h1 { font-size: 44px; margin: 0 0 8px; }
+.policy .updated { margin: 0 0 20px; color: var(--soft); font-weight: 800; }
+.policy h2 { margin: 26px 0 10px; font-size: 22px; }
+.policy p, .policy li { max-width: 72ch; }
+.policy .summary { max-width: 72ch; margin: 0; padding: 14px 20px 14px 38px; background: #fff; border: var(--line); border-radius: 18px; box-shadow: 0 5px 0 rgba(42, 27, 46, 0.12); }
+.policy .summary li { margin: 4px 0; }
+.policy a { text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+/* The foot */
+footer { max-width: 1080px; margin: 0 auto; padding: 26px 28px 40px; font-size: 15px; color: #fff; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0; }
+.facts div { border: 3px solid var(--edge); border-radius: 16px; padding: 10px 14px; background: #fff6e6; color: var(--ink); }
+.facts dt { font-size: 13px; color: var(--soft); }
+.facts dd { margin: 2px 0 0; font-weight: 800; }
+footer ul { list-style: none; padding: 0; margin: 16px 0 10px; display: flex; gap: 18px; flex-wrap: wrap; }
+footer a { color: #ffcf5a; }
+
+/* Phones */
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  .top { flex-wrap: wrap; gap: 10px; }
+  .top nav { order: 3; width: 100%; margin: 0; gap: 2px 16px; flex-wrap: wrap; font-size: 14px; }
+  .soon { margin-left: auto; }
+  main { grid-template-columns: 1fr; margin: 8px 10px 0; padding: 10px; }
+  .chopsticks-rest { top: -14px; }
+  .hero { grid-template-columns: 1fr; padding: 22px 18px 26px; }
+  .hero h1 { font-size: 40px; }
+  .lede { font-size: 18px; }
+  .stores img { height: 46px; }
+  .hero-art { height: 360px; }
+  .phone { right: 20px; width: 180px; }
+  .hero-kid { width: 120px; }
+  .block { padding: 22px 18px; }
+  .block h2 { font-size: 24px; }
+  .steps { grid-template-columns: 1fr; }
+  .cast { grid-template-columns: 1fr 1fr; }
+  .who .pic { height: 130px; }
+  .who .pic img { max-height: 130px; }
+  .row .sticks { height: 120px; }
+  .row .card { height: 128px; }
+  .tally { grid-template-columns: 1fr 1fr; }
+  .tally b { font-size: 38px; }
+  #collect h2 { font-size: 28px; }
+  .hype { font-size: 17px; }
+  .row .clap { width: 70px; height: 70px; }
+  .row .hand { width: 80px; height: 80px; }
+  .more { min-width: 84px; min-height: 56px; font-size: 16px; }
+  .many { font-size: 24px; }
+  .opens { display: flex; flex-direction: column; }
+  .opens .opening { order: 1; width: 100%; max-width: 250px; margin: 18px auto 0; }
+  .screens { grid-template-columns: 1fr 1fr; }
+  .screens .watch { grid-column: 1 / -1; max-width: 300px; margin: 0 auto; width: 100%; }
+  .qa { grid-template-columns: 1fr; }
+  .policy { padding: 24px 18px 28px; }
+  .policy h1 { font-size: 32px; }
+  .facts { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

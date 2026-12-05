@@ -1,0 +1,128 @@
+/* Powered by CoffeeGames: one stylesheet for every page. Colours are the splash's. */
+:root {
+  --bg: #2A1A12;      /* espresso */
+  --card: #352219;    /* the splash's soft circle */
+  --line: #4A3326;
+  --text: #F5E9D7;    /* cream */
+  --muted: #C8A784;
+  --link: #E6B07A;
+  --teal: #35C2B0;
+  --yellow: #FFC845;
+  --pink: #FF6B8B;
+  --blue: #7A8CFF;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+a { color: var(--link); overflow-wrap: anywhere; } /* long emails and URLs wrap on narrow phones */
+a:hover { color: var(--text); }
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 48px; }
+
+/* top bar on inner pages */
+.top { display: flex; justify-content: center; padding: 8px 0 24px; }
+.top img { width: 170px; height: auto; display: block; }
+
+h1, h2, h3 { line-height: 1.25; font-weight: 800; }
+h1 { font-size: 34px; margin: 0 0 6px; }
+h2 { font-size: 24px; margin: 44px 0 14px; }
+h3 { font-size: 18px; margin: 24px 0 4px; }
+
+/* home: the hero */
+.hero { position: relative; text-align: center; }
+.hero .art { width: min(300px, 78%); height: auto; display: block; margin: 0 auto; overflow: visible; }
+.logo-h { margin: 4px 0 0; }
+.hero .logo { width: min(320px, 85%); height: auto; display: block; margin: 0 auto; }
+.tagline { font-size: 24px; font-weight: 800; margin: 18px 0 4px; }
+.lead { color: var(--muted); margin: 0; }
+
+.bubble { position: absolute; border-radius: 50%; animation: floaty 5s ease-in-out infinite; }
+@keyframes floaty {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-14px) scale(1.08); }
+}
+
+/* home: coffee in, ideas swirl, games out */
+.story { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 40px 0 0; }
+.step { background: var(--card); border-radius: 18px; padding: 14px 18px; display: flex; align-items: center; gap: 14px; }
+.step svg { width: 46px; height: 46px; flex: none; display: block; }
+.step h3 { margin: 0; }
+.step p { margin: 0; color: var(--muted); font-size: 15px; }
+@media (min-width: 640px) {
+  .step { display: block; text-align: center; padding: 18px; }
+  .step svg { width: 52px; height: 52px; margin: 0 auto 6px; }
+  .step h3 { margin: 0 0 2px; }
+}
+.step:nth-child(1) svg { animation: wobble 3s ease-in-out infinite; }
+.step:nth-child(2) svg { animation: spin 9s linear infinite; }
+.step:nth-child(3) svg { animation: floaty 3.4s ease-in-out infinite; }
+@keyframes wobble { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(8deg); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* home: the games, as stickers */
+.games { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
+.game {
+  --accent: var(--link);
+  display: block; background: var(--card); border: 2px solid var(--accent); border-radius: 20px;
+  padding: 18px 20px; color: var(--text); text-decoration: none;
+  box-shadow: 5px 5px 0 var(--accent);
+  transition: transform .18s cubic-bezier(.3, 1.6, .5, 1), box-shadow .18s cubic-bezier(.3, 1.6, .5, 1);
+}
+/* every card bounces, link or not (Gem Bites' card has no link) */
+.game:hover { transform: translate(-3px, -3px) rotate(-.6deg); box-shadow: 8px 8px 0 var(--accent); color: var(--text); }
+.game:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--accent); }
+.game h3 { margin: 0 0 4px; font-size: 21px; }
+.game p { margin: 0; color: var(--muted); font-size: 16px; }
+
+.soon { display: block; margin-top: 14px; color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.stores { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.store {
+  display: inline-flex; align-items: center; padding: 7px 16px; border-radius: 999px;
+  background: var(--bg); border: 2px solid var(--line); color: var(--text); font-size: 15px; font-weight: 800;
+}
+
+/* game page */
+.status { color: var(--muted); margin: 0 0 20px; }
+.page-stores { margin: 0 0 8px; }
+.facts { margin: 0 0 24px; display: grid; gap: 8px; }
+.facts div { display: flex; gap: 14px; background: var(--card); border-radius: 12px; padding: 10px 16px; }
+.facts dt { flex: none; width: 92px; color: var(--muted); font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding-top: 2px; }
+.facts dd { margin: 0; }
+.links { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.links a {
+  display: flex; align-items: center; min-height: 52px; padding: 12px 18px;
+  background: var(--card); border: 2px solid var(--line); border-radius: 14px;
+  color: var(--text); text-decoration: none; font-weight: 700;
+}
+.links a:hover { border-color: var(--link); }
+
+/* policy text */
+.updated { color: var(--muted); margin: 0 0 24px; }
+.summary { background: var(--card); border-radius: 16px; padding: 16px 20px 16px 40px; margin: 0 0 8px; }
+.summary li { margin: 4px 0; }
+
+.dots { display: flex; justify-content: center; gap: 8px; margin: 40px 0 16px; }
+.dots span { width: 8px; height: 8px; border-radius: 50%; animation: hop 1.6s ease-in-out infinite; }
+.dots span:nth-child(1) { background: var(--teal); }
+.dots span:nth-child(2) { background: var(--yellow); animation-delay: .15s; }
+.dots span:nth-child(3) { background: var(--pink); animation-delay: .3s; }
+.dots span:nth-child(4) { background: var(--blue); animation-delay: .45s; }
+@keyframes hop { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(-6px); } }
+
+footer { text-align: center; color: var(--muted); font-size: 14px; }
+footer p { margin: 4px 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

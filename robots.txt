@@ -1,0 +1,5 @@
+# Every search engine and AI answer engine is welcome (Google, Bing, ChatGPT search, Perplexity...).
+User-agent: *
+Allow: /
+
+Sitemap: https://poweredbycoffeegames.com/sitemap.xml
