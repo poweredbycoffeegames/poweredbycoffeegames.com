@@ -50,8 +50,8 @@ main::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-e
 section { scroll-margin-top: 80px; }
 .nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 26px; height: 68px; padding: 0 max(24px, (100% - var(--max)) / 2);
   background: rgba(35, 16, 15, .8); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
-.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
-.brand img { width: 38px; height: 38px; border-radius: 11px; border: 2.5px solid var(--cream); }
+.brand { flex: none; }
+.brand img { height: 38px; width: auto; display: block; }
 .nav nav { display: flex; gap: 20px; margin-left: auto; font-size: 15px; color: var(--muted); }
 .nav nav a:hover { color: var(--text); }
 .btn { display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 24px; border-radius: 999px; font-weight: 800; font-size: 16px; color: var(--ink);
@@ -202,6 +202,8 @@ em.hot { font-style: normal; background: linear-gradient(90deg, var(--gold), var
 @media (max-width: 760px) {
   .nav { height: 60px; gap: 12px; }
   .nav nav { display: none; }
+  .brand img { height: 32px; }
+  .brand img { height: 32px; }
   .btn-small { margin-left: auto; }
   .tl { grid-template-columns: 1fr; gap: 26px; text-align: left; }
   .tl li { display: grid; grid-template-columns: 104px 1fr; column-gap: 18px; align-items: center; }
@@ -240,7 +242,7 @@ em.hot { font-style: normal; background: linear-gradient(90deg, var(--gold), var
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z"/></symbol><symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></symbol><symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9"/><path d="M12 12c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5z"/><path d="M12 14.5c0-3.2-2.4-5.2-5.6-5.2 0 3.2 2.4 5.2 5.6 5.2z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol></svg>
 <header class="nav">
-  <a class="brand" href="#top"><img src="assets/img/app-icon-1024.png" alt="" width="38" height="38">How To Chopsticks</a>
+  <a class="brand" href="../"><img src="../assets/logo.svg" alt="Powered by CoffeeGames, home" width="278" height="106"></a>
   <nav aria-label="On this page"><a href="#play">How to play</a><a href="#collect">Collect</a><a href="#places">Places</a><a href="#meet">Characters</a><a href="#see">Watch</a><a href="#parents">Questions</a></nav>
   <a class="btn btn-small" href="#get">Play now</a>
 </header>
