@@ -17,150 +17,359 @@
 <meta property="og:image:alt" content="How To Chopsticks: the robot hand feeds the smiling kid with its chopsticks">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [
-{"@type": ["VideoGame", "MobileApplication"], "@id": "https://poweredbycoffeegames.com/how-to-chopsticks/#game", "name": "How To Chopsticks", "description": "A mobile game where you teach a robot hand to use chopsticks: pick up the rice, carry it steady and feed the kid, in game levels across a map of places.", "url": "https://poweredbycoffeegames.com/how-to-chopsticks/", "image": "https://poweredbycoffeegames.com/how-to-chopsticks/assets/img/share.png", "screenshot": ["https://poweredbycoffeegames.com/how-to-chopsticks/assets/img/store-feed-the-kid.webp", "https://poweredbycoffeegames.com/how-to-chopsticks/assets/img/store-travel-to-new-places.webp"], "gamePlatform": ["Android", "iOS"], "inLanguage": ["en", "ja", "de", "zh-Hans", "zh-Hant", "ko"], "operatingSystem": "Android, iOS", "applicationCategory": "GameApplication", "genre": ["Casual", "Physics"], "inLanguage": "en", "isAccessibleForFree": true, "trailer": {"@id": "https://poweredbycoffeegames.com/how-to-chopsticks/#ad"}, "author": {"@type": "Organization", "@id": "https://poweredbycoffeegames.com/#organization", "name": "Powered by CoffeeGames", "url": "https://poweredbycoffeegames.com/"}, "publisher": {"@type": "Organization", "@id": "https://poweredbycoffeegames.com/#organization", "name": "Powered by CoffeeGames", "url": "https://poweredbycoffeegames.com/"}},
+{"@type": ["VideoGame", "MobileApplication"], "@id": "https://poweredbycoffeegames.com/how-to-chopsticks/#game", "name": "How To Chopsticks", "description": "A mobile game where you teach a robot hand to use chopsticks: pick up the rice, carry it steady and feed the kid, in game levels across a map of places.", "url": "https://poweredbycoffeegames.com/how-to-chopsticks/", "image": "https://poweredbycoffeegames.com/how-to-chopsticks/assets/img/share.png", "screenshot": ["https://poweredbycoffeegames.com/how-to-chopsticks/assets/img/store-feed-the-kid.webp", "https://poweredbycoffeegames.com/how-to-chopsticks/assets/img/store-travel-to-new-places.webp"], "gamePlatform": ["Android", "iOS"], "inLanguage": ["en", "ja", "de", "zh-Hans", "zh-Hant", "ko"], "operatingSystem": "Android, iOS", "applicationCategory": "GameApplication", "genre": ["Casual", "Physics"], "isAccessibleForFree": true, "trailer": {"@id": "https://poweredbycoffeegames.com/how-to-chopsticks/#ad"}, "author": {"@type": "Organization", "@id": "https://poweredbycoffeegames.com/#organization", "name": "Powered by CoffeeGames", "url": "https://poweredbycoffeegames.com/"}, "publisher": {"@type": "Organization", "@id": "https://poweredbycoffeegames.com/#organization", "name": "Powered by CoffeeGames", "url": "https://poweredbycoffeegames.com/"}},
 {"@type": "VideoObject", "@id": "https://poweredbycoffeegames.com/how-to-chopsticks/#ad", "name": "How To Chopsticks, played in real time", "description": "Game level 25 of How To Chopsticks, played in real time: light the candle with a clap, cook a slice of beef, dip it and feed the kid, then two mistakes. Do you know how to chopsticks?", "thumbnailUrl": "https://poweredbycoffeegames.com/how-to-chopsticks/assets/media/how-to-chopsticks-ad-poster.webp", "contentUrl": "https://poweredbycoffeegames.com/how-to-chopsticks/assets/media/how-to-chopsticks-ad.mp4", "uploadDate": "2026-10-31", "duration": "PT30S"},
 {"@type": "FAQPage", "@id": "https://poweredbycoffeegames.com/how-to-chopsticks/#parents", "mainEntity": [
  {"@type": "Question", "name": "Who is it for?", "acceptedAnswer": {"@type": "Answer", "text": "Players aged 13 and over (see our terms: https://poweredbycoffeegames.com/how-to-chopsticks/terms/)."}},
  {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, free to play. Coins, bundles, a monthly pass, unlimited lives and No Ads can be bought with real money."}},
- {"@type": "Question", "name": "Are there ads?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes a short ad after a game level is lost; No Ads removes them for good. Players can also choose to watch one for an extra life or a tip. Where the law allows, the ads are personalised; players can turn that off in the game's Settings."}},
+ {"@type": "Question", "name": "Are there ads?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes a short ad between games, and a banner along the top of the garden; No Ads removes them for good. Players can also choose to watch one for an extra life or a tip. Where the law allows, the ads are personalised; players can turn that off in the game's Settings."}},
  {"@type": "Question", "name": "Can players talk to strangers?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no chat and no way to message other players."}},
  {"@type": "Question", "name": "Does it need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. It plays without signing in."}},
  {"@type": "Question", "name": "What does it collect?", "acceptedAnswer": {"@type": "Answer", "text": "Read our privacy policy (https://poweredbycoffeegames.com/how-to-chopsticks/privacy/). This page has no trackers."}},
  {"@type": "Question", "name": "Who made it?", "acceptedAnswer": {"@type": "Answer", "text": "Powered by CoffeeGames, a small studio in Singapore."}}]}
 ]}</script>
 <link rel="icon" href="assets/img/app-icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/page.css">
+<style>
+@font-face { font-family: 'M PLUS Rounded 1c'; font-weight: 500; font-display: swap; src: url(assets/fonts/m-plus-rounded-1c-latin-500-normal.woff2) format('woff2'); }
+@font-face { font-family: 'M PLUS Rounded 1c'; font-weight: 800; font-display: swap; src: url(assets/fonts/m-plus-rounded-1c-latin-800-normal.woff2) format('woff2'); }
+:root { --bg: #23100F; --bg2: #2F1517; --cream: #FFF6E6; --blush: #FFC3D0; --ink: #2A1B2E; --edge: #1A0B0E; --lacquer: #C0392B; --rim: #E0573F;
+  --accent: #FF8A3D; --gold: #FFCF5A; --text: #FFF3EA; --muted: #E9C3B8; --line: rgba(255, 236, 226, .12); --line2: rgba(255, 236, 226, .22); --max: 1180px; color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 500 17px/1.6 'M PLUS Rounded 1c', system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { color: inherit; text-decoration: none; overflow-wrap: anywhere; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3 { font-weight: 800; line-height: 1.05; letter-spacing: -.02em; margin: 0; }
+p { margin: 0; }
+.ic { width: 20px; height: 20px; flex: none; }
+.wrap { width: min(var(--max), 100% - 48px); margin-inline: auto; }
+main { position: relative; isolation: isolate; }
+main::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: url(assets/img/wave.svg) 0 0 / 48px 24px;
+  -webkit-mask-image: linear-gradient(180deg, #000, rgba(0, 0, 0, .5) 30%, rgba(0, 0, 0, .5) 85%, transparent);
+  mask-image: linear-gradient(180deg, #000, rgba(0, 0, 0, .5) 30%, rgba(0, 0, 0, .5) 85%, transparent); }
+section { scroll-margin-top: 80px; }
+.nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 26px; height: 68px; padding: 0 max(24px, (100% - var(--max)) / 2);
+  background: rgba(35, 16, 15, .8); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
+.brand img { width: 38px; height: 38px; border-radius: 11px; border: 2.5px solid var(--cream); }
+.nav nav { display: flex; gap: 20px; margin-left: auto; font-size: 15px; color: var(--muted); }
+.nav nav a:hover { color: var(--text); }
+.btn { display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 24px; border-radius: 999px; font-weight: 800; font-size: 16px; color: var(--ink);
+  background: linear-gradient(180deg, #FFE08A, var(--gold) 45%, var(--accent)); border: 3px solid var(--edge); box-shadow: 0 5px 0 var(--edge); transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 7px 0 var(--edge); }
+.btn-small { height: 42px; padding: 0 18px; font-size: 14px; box-shadow: 0 4px 0 var(--edge); }
+.stores { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+.stores a { display: block; line-height: 0; transition: transform .2s; }
+.stores a:hover { transform: translateY(-2px); }
+.stores img { height: 54px; width: auto; }
+.chip { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; border-radius: 999px; font-size: 13px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
+  background: rgba(255, 246, 230, .07); box-shadow: 0 0 0 1px var(--line2) inset; color: var(--muted); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #7BE08F; box-shadow: 0 0 0 4px rgba(123, 224, 143, .2); }
+.eyebrow { font-size: 13px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.head { text-align: center; margin-bottom: 46px; }
+.head h2 { font-size: clamp(34px, 4.2vw, 56px); margin-top: 10px; }
+.head p { color: var(--muted); max-width: 600px; margin: 14px auto 0; font-size: 18px; }
+em.hot { font-style: normal; background: linear-gradient(90deg, var(--gold), var(--accent) 45%, var(--blush)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.box { background: var(--cream); color: var(--ink); border: 4px solid var(--edge); border-radius: 24px; box-shadow: inset 0 -6px 0 rgba(42, 27, 46, .07), 0 8px 0 rgba(0, 0, 0, .35); }
+.num { font-weight: 800; line-height: .8; color: transparent; -webkit-text-stroke: 1.5px currentColor; }
+.phone { position: absolute; aspect-ratio: 9 / 16; border-radius: 34px; padding: 8px; background: var(--edge); border: 3px solid #3a1d20; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .8); }
+.phone img, .phone video { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 26px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@property --spin { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+@keyframes ringspin { to { --spin: 360deg; } }
+@property --slide { syntax: '<percentage>'; inherits: false; initial-value: 0%; }
+@keyframes tick { to { --slide: -50%; } }
+
+.hero { position: relative; overflow: hidden; text-align: center; padding: 50px 0 0; }
+.hero::before { content: ''; position: absolute; inset: 0; pointer-events: none; background:
+  radial-gradient(42% 42% at 50% 74%, rgba(224, 87, 63, .38), transparent 70%),
+  radial-gradient(30% 30% at 28% 86%, rgba(255, 195, 208, .14), transparent 70%),
+  radial-gradient(30% 30% at 74% 88%, rgba(255, 207, 90, .14), transparent 70%); }
+.hero .wrap { position: relative; }
+.hero h1 { font-size: clamp(48px, 7.6vw, 116px); line-height: .95; letter-spacing: -.035em; margin: 20px auto 18px; }
+.hero .lede { font-size: 20px; color: var(--muted); max-width: 560px; margin: 0 auto 28px; }
+.hero .free { margin-top: 14px; font-weight: 800; color: var(--gold); }
+.stage { --pad: 70px; --w: min(620px, 84vw); position: relative; width: var(--w); aspect-ratio: 1; margin: 40px auto 0; }
+.ring { position: absolute; border-radius: 50%; border: 2px dashed rgba(255, 195, 208, .2); z-index: 2; inset: var(--pad); --r: calc(var(--w) / -2 + var(--pad)); }
+.ring .t { position: absolute; left: 50%; top: 50%; width: 96px; height: 96px; margin: -48px;
+  transform: rotate(calc(var(--a) + var(--spin))) translateY(var(--r)) rotate(calc((var(--a) + var(--spin)) * -1)); animation: ringspin 70s linear infinite; }
+.ring .f { position: relative; display: block; width: 100%; height: 100%; }
+.ring .disc { display: grid; place-items: center; width: 100%; height: 100%; overflow: hidden; border-radius: 50%; border: 3px solid var(--edge); background: var(--cream); box-shadow: 0 0 0 3px var(--cream), 0 12px 20px -6px rgba(0, 0, 0, .7); }
+.ring .disc img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ring .disc.fit img { width: 74%; height: 74%; object-fit: contain; }
+.ring .disc.soon { background: var(--bg2); border: 3px dashed var(--blush); box-shadow: none; color: var(--blush); }
+.ring .disc.soon .ic { width: 42%; height: 42%; }
+.ring .f b { position: absolute; left: 50%; top: 100%; transform: translate(-50%, -10px); white-space: nowrap; font-size: 13px; font-weight: 800; line-height: 1;
+  color: var(--cream); background: var(--lacquer); border: 2px solid var(--edge); border-radius: 999px; padding: 5px 10px; }
+.stage .phone { width: 32%; left: 34%; top: 22%; z-index: 1; }
+.stage .hand { position: absolute; width: 46%; left: -12%; bottom: 6%; z-index: 3; filter: drop-shadow(0 18px 24px rgba(0, 0, 0, .55)); }
+.stage .kid { position: absolute; height: 52%; width: auto; right: -4%; bottom: 0; z-index: 3; filter: drop-shadow(0 18px 24px rgba(0, 0, 0, .55)); }
+.bubble { position: absolute; right: 18%; bottom: 47%; z-index: 4; background: var(--cream); color: var(--ink); border: 3px solid var(--edge); border-radius: 22px; padding: 8px 16px; font-weight: 800; font-size: 18px; }
+.bubble::after { content: ''; position: absolute; right: 30px; bottom: -12px; width: 18px; height: 18px; background: var(--cream); border-right: 3px solid var(--edge); border-bottom: 3px solid var(--edge); transform: rotate(45deg); }
+
+.ticker { position: relative; border-block: 1px solid var(--line); background: rgba(26, 11, 14, .7); padding: 22px 0 18px; }
+.ticker .rest { position: absolute; left: 6%; width: 88%; top: -24px; height: auto; pointer-events: none; z-index: 2; }
+.ticker .clip { overflow: hidden; white-space: nowrap; }
+.ticker-in { display: inline-flex; transform: translateX(var(--slide)); animation: tick 40s linear infinite; }
+.ticker span { display: inline-flex; align-items: center; gap: 44px; padding-right: 44px; font-size: 24px; font-weight: 800; color: var(--muted); }
+.ticker .ic { width: 22px; height: 22px; color: var(--accent); }
+
+.play { padding: 110px 0 40px; }
+.tl { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; position: relative; text-align: center; }
+.tl::before { content: ''; position: absolute; top: 74px; left: 17%; right: 17%; border-top: 3px dashed rgba(255, 195, 208, .3); }
+.tl .node { position: relative; width: 148px; height: 148px; margin: 0 auto 22px; border-radius: 50%; display: grid; place-items: center; overflow: hidden; }
+.tl .node img { width: 78%; height: 78%; object-fit: contain; }
+.tl .node img.bite { width: 58%; height: 58%; }
+.tl .n { display: block; color: var(--accent); font-weight: 800; letter-spacing: .1em; font-size: 14px; margin-bottom: 4px; }
+.tl h3 { font-size: 26px; margin-bottom: 6px; }
+.tl p { color: var(--muted); max-width: 270px; margin: 0 auto; }
+
+.meet { padding: 100px 0 40px; }
+.cast { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.who { position: relative; padding: 20px 20px 24px; transition: transform .2s; }
+.who:hover { transform: translateY(-4px) rotate(-.6deg); }
+.who .num { font-size: 38px; color: var(--lacquer); opacity: .6; flex: none; }
+.who .pic { height: 230px; display: grid; place-items: end center; border-radius: 16px; background: radial-gradient(70% 70% at 50% 70%, #FFE3EA, #FFF0F2 70%); margin-bottom: 16px; overflow: hidden; }
+.who .pic img { max-height: 210px; width: auto; }
+.who h3 { font-size: 22px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.who p { color: #5B4F63; font-size: 15.5px; }
+
+.places { padding: 100px 0 40px; }
+.map { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 30px 16px; }
+.place { text-align: center; font-weight: 800; font-size: 15px; line-height: 1.25; }
+.place img { display: block; width: 96px; height: 96px; margin: 0 auto 10px; border-radius: 50%; border: 3px solid var(--edge); box-shadow: 0 0 0 3px var(--cream), 0 10px 18px -6px rgba(0, 0, 0, .7); transition: transform .2s; }
+.place:hover img { transform: scale(1.06) rotate(-4deg); }
+.place small { display: block; color: var(--accent); font-size: 12px; letter-spacing: .1em; margin-bottom: 2px; }
+
+.collect { padding: 100px 0 40px; }
+.tally { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 26px; }
+.tally div { text-align: center; padding: 22px 10px; border-radius: 22px; background: rgba(255, 246, 230, .04); box-shadow: 0 0 0 1px var(--line) inset; }
+.tally b { display: block; font-size: clamp(56px, 7vw, 96px); line-height: .9; font-weight: 800; color: var(--accent); -webkit-text-stroke: 3px var(--edge); paint-order: stroke fill; text-shadow: 0 5px 0 var(--edge); }
+.tally span { display: block; margin-top: 10px; font-weight: 800; color: var(--muted); }
+.tiers { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 40px; }
+.tiers span { padding: 6px 14px; border-radius: 999px; font-weight: 800; font-size: 14px; color: var(--ink); border: 2px solid var(--edge); }
+.t-common { background: #c4ecb8; } .t-uncommon { background: #c2e2ff; } .t-rare { background: #ddd2ff; } .t-legendary { background: #ffe39b; }
+.t-enigmatic { background: linear-gradient(120deg, #2f2557, #5a3d9a 60%, #2f6f8f); color: #fff !important; }
+.vault { display: grid; grid-template-columns: 300px 1fr; gap: 26px; align-items: start; }
+.opening { margin: 0; text-align: center; }
+.opening figcaption { font-weight: 800; font-size: 20px; margin-bottom: 14px; color: var(--gold); }
+.opening .phone { position: relative; width: 100%; }
+.shelves { display: grid; gap: 16px; }
+.shelf { padding: 18px 22px 20px; }
+.shelf h3 { font-size: 19px; margin-bottom: 12px; }
+.shelf .row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.shelf .sticks { height: 150px; width: auto; }
+.shelf .card { height: 104px; width: auto; border-radius: 8px; }
+.shelf .clap { width: 56px; height: 56px; }
+.shelf .hand { width: 64px; height: 64px; }
+.more { padding: 6px 14px; border-radius: 999px; background: var(--ink); color: var(--cream); font-weight: 800; font-size: 14px; }
+.many { text-align: center; margin-top: 22px; font-weight: 800; color: var(--muted); }
+
+.see { padding: 100px 0 40px; }
+.fan { position: relative; aspect-ratio: 900 / 640; max-width: 900px; margin: 0 auto; }
+.fan .phone { width: 30%; top: 50%; }
+.fan .a { left: 4%; translate: 0 -50%; rotate: -8deg; }
+.fan .b { left: 34%; translate: 0 -52%; z-index: 2; width: 32%; }
+.fan .c { left: 66%; translate: 0 -50%; rotate: 8deg; }
+.see figcaption { text-align: center; font-weight: 800; margin-top: 4px; }
+
+.qa-sec { padding: 100px 0 40px; }
+.qa { columns: 2; column-gap: 16px; }
+.qa > div { break-inside: avoid; margin-bottom: 16px; padding: 24px 26px; border-radius: 22px; background: rgba(255, 246, 230, .04); box-shadow: 0 0 0 1px var(--line) inset; }
+.qa h3 { font-size: 19px; margin-bottom: 6px; letter-spacing: 0; }
+.qa p { color: var(--muted); }
+.qa a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+
+.get { padding: 130px 0 90px; text-align: center; }
+.get h2 { font-size: clamp(64px, 11vw, 168px); line-height: .9; letter-spacing: -.04em; }
+.get p { color: var(--muted); margin: 34px 0 30px; font-size: 18px; }
+
+.foot { border-top: 1px solid var(--line); padding: 44px 0 52px; color: var(--muted); font-size: 14px; }
+.facts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin: 0 0 30px; }
+.facts dt { font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.facts dd { margin: 4px 0 0; color: var(--text); }
+.nw { white-space: nowrap; }
+.foot ul { list-style: none; margin: 0 0 18px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 26px; }
+.foot ul a:hover { color: var(--text); }
+
+@media (max-width: 980px) {
+  .cast { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .map { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .vault { grid-template-columns: 1fr; }
+  .opening { max-width: 280px; margin: 0 auto; }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .nav { height: 60px; gap: 12px; }
+  .nav nav { display: none; }
+  .btn-small { margin-left: auto; }
+  .tl { grid-template-columns: 1fr; gap: 26px; text-align: left; }
+  .tl li { display: grid; grid-template-columns: 104px 1fr; column-gap: 18px; align-items: center; }
+  .tl .node { width: 104px; height: 104px; margin: 0; grid-row: 1 / span 3; }
+  .tl p { margin: 0; }
+  .tl::before { display: none; }
+  .tally { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qa { columns: 1; }
+  .stores img { height: 46px; }
+}
+@media (max-width: 560px) {
+  .stage { --pad: 52px; --w: 90vw; }
+  .ring .t { width: 58px; height: 58px; margin: -29px; }
+  .ring .f b { font-size: 10px; padding: 3px 7px; transform: translate(-50%, -6px); }
+  .bubble { font-size: 14px; padding: 6px 12px; }
+  .ticker span { font-size: 19px; gap: 30px; padding-right: 30px; }
+  .cast { gap: 12px; }
+  .who { padding: 12px 12px 16px; }
+  .who .num { font-size: 26px; }
+  .who .pic { height: 150px; }
+  .who .pic img { max-height: 140px; }
+  .who h3 { font-size: 17px; }
+  .who p { font-size: 14px; }
+  .fan { aspect-ratio: 5 / 4; margin: 0 -8px; }
+  .fan .phone { width: 34%; }
+  .fan .a { left: 0; }
+  .fan .b { left: 30%; width: 40%; }
+  .fan .c { left: 66%; }
+  .shelf .sticks { height: 90px; }
+  .shelf .card { height: 84px; }
+  .play, .meet, .places, .collect, .see, .qa-sec { padding-top: 76px; }
+}
+@media (prefers-reduced-motion: reduce) { .ring .t, .ticker-in { animation: none; } * { transition: none !important; } }
+</style>
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="#top"><img src="assets/img/app-icon.svg" alt="" width="42" height="42"><span>How To Chopsticks</span></a>
-  <nav aria-label="On this page"><a href="#play">How to play</a><a href="#meet">Characters</a><a href="#places">Places</a><a href="#collect">Collect</a><a href="#see">Watch</a><a href="#parents">Questions</a></nav>
-  <span class="soon">Play now</span>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z"/></symbol><symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7.5 8.5 6 8.5-6"/></symbol><symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9"/><path d="M12 12c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5z"/><path d="M12 14.5c0-3.2-2.4-5.2-5.6-5.2 0 3.2 2.4 5.2 5.6 5.2z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol></svg>
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/img/app-icon-1024.png" alt="" width="38" height="38">How To Chopsticks</a>
+  <nav aria-label="On this page"><a href="#play">How to play</a><a href="#collect">Collect</a><a href="#places">Places</a><a href="#meet">Characters</a><a href="#see">Watch</a><a href="#parents">Questions</a></nav>
+  <a class="btn btn-small" href="#get">Play now</a>
 </header>
-<main>
-  <svg class="chopsticks-rest" viewBox="0 0 1000 56" aria-hidden="true" focusable="false">
-    <defs><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d39c"/><stop offset="1" stop-color="#c9945a"/></linearGradient></defs>
-    <g transform="rotate(-0.9 500 28)"><path d="M6 8 L990 15 Q996 18 990 21 L6 28 Z" fill="url(#wood)"/><path d="M6 8 L150 9 L150 27 L6 28 Z" fill="#c0392b"/><path d="M6 8 L990 15 Q996 18 990 21 L6 28 Z" fill="none" stroke="#1a0b0e" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></g>
-    <g transform="rotate(0.7 500 28)"><path d="M10 28 L994 35 Q1000 38 994 41 L10 48 Z" fill="url(#wood)"/><path d="M10 28 L154 29 L154 47 L10 48 Z" fill="#c0392b"/><path d="M10 28 L994 35 Q1000 38 994 41 L10 48 Z" fill="none" stroke="#1a0b0e" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></g>
-  </svg>
-  <section class="hero" id="top">
-    <div class="hero-words">
-      <h1>How To Chopsticks</h1>
-      <p class="lede">Teach a robot hand to use chopsticks. Pick up the rice, carry it steady, and feed the kid.</p>
-      <p class="stores"><a href="https://play.google.com/store/apps/details?id=com.howtochopsticks.app"><img src="assets/img/badge-google-play.png" alt="Get it on Google Play" width="564" height="168"></a><a href="https://apps.apple.com/app/id6816582939"><img src="assets/img/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a></p>
-      <p class="tag">Free to play</p>
-    </div>
-    <div class="hero-art">
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <span class="chip"><span class="dot"></span>Out now on Android and iPhone</span>
+    <h1>How To <em class="hot">Chopsticks</em></h1>
+    <p class="lede">Teach a robot hand to use chopsticks. Pick up the rice, carry it steady, and feed the kid.</p>
+    <p class="stores"><a href="https://play.google.com/store/apps/details?id=com.howtochopsticks.app"><img src="assets/img/badge-google-play.png" alt="Get it on Google Play" width="564" height="168"></a><a href="https://apps.apple.com/app/id6816582939"><img src="assets/img/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a></p>
+    <p class="free">Free to play</p>
+    <div class="stage">
+      <div class="ring" aria-hidden="true"><span class="t" style="--a: 0deg"><span class="f"><span class="disc "><img src="assets/media/how-to-chopsticks-opening-poster.webp" alt=""></span><b>Unbox chopsticks</b></span></span><span class="t" style="--a: 51deg"><span class="f"><span class="disc "><img src="assets/img/unbox-card.webp" alt=""></span><b>Unbox cards</b></span></span><span class="t" style="--a: 103deg"><span class="f"><span class="disc fit"><img src="assets/img/clap-popper.svg" alt=""></span><b>Claps</b></span></span><span class="t" style="--a: 154deg"><span class="f"><span class="disc "><img src="assets/img/garden.webp" alt=""></span><b>Garden</b></span></span><span class="t" style="--a: 206deg"><span class="f"><span class="disc fit"><img src="assets/img/hand-cat-shelf.webp" alt=""></span><b>Hands</b></span></span><span class="t" style="--a: 257deg"><span class="f"><span class="disc "><img src="assets/img/pond-badge.webp" alt=""></span><b>Places</b></span></span><span class="t" style="--a: 309deg"><span class="f"><span class="disc fit"><img src="assets/img/chef-sushi.webp" alt=""></span><b>Characters</b></span></span></div>
       <div class="phone"><img src="assets/img/screen-feed-carry.webp" alt="The game on a phone: the robot hand carries a bite of rice on its chopsticks to the kid" width="540" height="960"></div>
+      <img class="hand" src="assets/img/robot-hand-chopsticks.webp" alt="" width="1030" height="842">
       <span class="bubble" aria-hidden="true">Feed me!</span>
-      <img class="hero-kid" src="assets/img/kid-tee.webp" alt="The kid, smiling, in a green T-shirt with a rice bowl on it" width="274" height="560">
+      <img class="kid" src="assets/img/kid-tee.webp" alt="The kid, smiling, in a green T-shirt with a rice bowl on it" width="274" height="560">
     </div>
-  </section>
+  </div>
+</section>
+<div class="ticker">
+  <svg class="rest" viewBox="0 0 1000 56" aria-hidden="true">
+    <defs><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d39c"></stop><stop offset="1" stop-color="#c9945a"></stop></linearGradient></defs>
+    <g transform="rotate(-0.9 500 28)"><path d="M6 8 L990 15 Q996 18 990 21 L6 28 Z" fill="url(#wood)"></path><path d="M6 8 L150 9 L150 27 L6 28 Z" fill="#c0392b"></path><path d="M6 8 L990 15 Q996 18 990 21 L6 28 Z" fill="none" stroke="#1a0b0e" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round"></path></g>
+    <g transform="rotate(0.7 500 28)"><path d="M10 28 L994 35 Q1000 38 994 41 L10 48 Z" fill="url(#wood)"></path><path d="M10 28 L154 29 L154 47 L10 48 Z" fill="#c0392b"></path><path d="M10 28 L994 35 Q1000 38 994 41 L10 48 Z" fill="none" stroke="#1a0b0e" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round"></path></g>
+  </svg>
+  <div class="clip"><div class="ticker-in" aria-hidden="true"><span>Pick up<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Carry<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Feed<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>More than a hundred game levels<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Over 190 looks to collect<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Six languages<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Free to play<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Pick up<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Carry<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Feed<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>More than a hundred game levels<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Over 190 looks to collect<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Six languages<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span><span>Free to play<svg class="ic" aria-hidden="true"><use href="#i-spark"></use></svg></span></div></div>
+</div>
 
-  <section class="block" id="play">
-    <h2>How to play</h2>
-    <p class="sub">Easy to learn, hard to master. Real physics: every grain can fall.</p>
-    <div class="steps">
-      <div class="step"><div class="pic"><img src="assets/img/hand-robot.webp" alt="The robot hand holding a pair of chopsticks" width="743" height="939"></div><h3>Pick up</h3><p>Two fingers squeeze the chopsticks shut on the rice.</p></div>
-      <div class="step"><div class="pic"><img class="bite" src="assets/img/bite-trim.webp" alt="A bite of rice held between the chopsticks' tips" width="64" height="59"></div><h3>Carry</h3><p>Slide to carry the bite, steady, so nothing falls.</p></div>
-      <div class="step"><div class="pic"><img src="assets/img/kid-tee.webp" alt="The kid waiting to be fed" width="274" height="560"></div><h3>Feed</h3><p>Bring it to the kid's mouth. Chew, chew, yum!</p></div>
-    </div>
-  </section>
+<section class="play" id="play">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">01 · How to play</span><h2>Easy to learn, hard to master.</h2><p>Real physics: every grain can fall.</p></div>
+    <ol class="tl">
+      <li><span class="node box"><img src="assets/img/hand-robot.webp" alt="The robot hand holding a pair of chopsticks" width="743" height="939"></span><span class="n">STEP 1</span><h3>Pick up</h3><p>Two fingers squeeze the chopsticks shut on the rice.</p></li>
+      <li><span class="node box"><img class="bite" src="assets/img/bite-trim.webp" alt="A bite of rice held between the chopsticks' tips" width="64" height="59"></span><span class="n">STEP 2</span><h3>Carry</h3><p>Slide to carry the bite, steady, so nothing falls.</p></li>
+      <li><span class="node box"><img src="assets/img/kid-tee.webp" alt="The kid waiting to be fed" width="274" height="560"></span><span class="n">STEP 3</span><h3>Feed</h3><p>Bring it to the kid's mouth. Chew, chew, yum!</p></li>
+    </ol>
+  </div>
+</section>
 
-  <section class="block" id="meet">
-    <h2>Meet the characters</h2>
-    <div class="cast">
-      <div class="who"><div class="pic"><img src="assets/img/kid-tee.webp" alt="The kid: brown hair, a big smile, a green T-shirt" width="274" height="560"></div><h3>The kid</h3><p>Always hungry, always happy to see you.</p></div>
-      <div class="who"><div class="pic"><img src="assets/img/hand-robot.webp" alt="The robot hand: white, with dark joints and an orange cuff" width="743" height="939"></div><h3>The robot hand</h3><p>New to chopsticks. Learning fast, with your help.</p></div>
-      <div class="who"><div class="pic"><img src="assets/img/chef-sushi.webp" alt="The chef in a sushi coat, holding tongs" width="356" height="560"></div><h3>The chef</h3><p>Cooks the beef and drops more into the wok.</p></div>
-      <div class="who"><div class="pic"><img src="assets/img/baby-onesie.webp" alt="The baby in a blue onesie" width="300" height="560"></div><h3>The baby</h3><p>Flies a toy plane about. Don't let it knock your bite off!</p></div>
-    </div>
-  </section>
-
-  <section class="block" id="places">
-    <h2>From the kitchen to New Year's Eve</h2>
-    <p class="sub">More than a hundred game levels across places on a map, with more on the way.</p>
-    <div class="places">
-      <div class="place"><img src="assets/img/kitchen-badge.webp" alt="" width="180" height="180">The kitchen</div>
-      <div class="place"><img src="assets/img/jungle-badge.webp" alt="" width="180" height="180">The jungle</div>
-      <div class="place"><img src="assets/img/shops-badge.webp" alt="" width="180" height="180">The shops</div>
-      <div class="place"><img src="assets/img/pond-badge.webp" alt="" width="180" height="180">The pond</div>
-      <div class="place"><img src="assets/img/mountain-badge.webp" alt="" width="180" height="180">The mountain</div>
-      <div class="place"><img src="assets/img/stage6-badge.webp" alt="" width="180" height="180">The farm</div>
-      <div class="place"><img src="assets/img/stage7-badge.webp" alt="" width="180" height="180">The farmhouse</div>
-      <div class="place"><img src="assets/img/stage8-badge.webp" alt="" width="180" height="180">The summer festival</div>
-      <div class="place"><img src="assets/img/stage9-badge.webp" alt="" width="180" height="180">The lantern night</div>
-      <div class="place"><img src="assets/img/stage10-badge.webp" alt="" width="180" height="180">Into the city</div>
-      <div class="place"><img src="assets/img/stage11-badge.webp" alt="" width="180" height="180">The hawker centre</div>
-      <div class="place"><img src="assets/img/stage12-badge.webp" alt="" width="180" height="180">The harbour</div>
-      <div class="place"><img src="assets/img/stage13-badge.webp" alt="" width="180" height="180">The first snow</div>
-      <div class="place"><img src="assets/img/stage14-badge.webp" alt="" width="180" height="180">The hot springs</div>
-      <div class="place"><img src="assets/img/stage15-badge.webp" alt="" width="180" height="180">New Year's Eve</div>
-    </div>
-  </section>
-
-  <section class="block" id="collect">
-    <h2>Collect them all!</h2>
-    <p class="sub hype">Win coins as you play, then spend them on over 190 looks: chopsticks that glow, profile cards that sparkle, claps that burst over the table, and hands from a cat's paw to an octopus.</p>
-    <div class="tally">
-      <div><b>76</b><span>chopsticks</span></div>
-      <div><b>51</b><span>profile cards</span></div>
-      <div><b>55</b><span>claps</span></div>
-      <div><b>12</b><span>hands</span></div>
-    </div>
+<section class="collect" id="collect">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">02 · Collect</span><h2>Collect them all!</h2><p>Win coins as you play, then spend them on over 190 looks: chopsticks that glow, profile cards that sparkle, claps that burst over the table, and hands from a cat's paw to an octopus.</p></div>
+    <div class="tally"><div><b>76</b><span>chopsticks</span></div><div><b>51</b><span>profile cards</span></div><div><b>55</b><span>claps</span></div><div><b>12</b><span>hands</span></div></div>
     <p class="tiers"><span class="t-common">Common</span><span class="t-uncommon">Uncommon</span><span class="t-rare">Rare</span><span class="t-legendary">Legendary</span><span class="t-enigmatic">Enigmatic</span></p>
-    <div class="shelf opens"><h3>Chopsticks</h3>
-      <figure class="opening"><figcaption>Open them yourself!</figcaption><video controls playsinline preload="none" poster="assets/media/how-to-chopsticks-opening-poster.webp" width="540" height="960" aria-label="Falling stars chopsticks bought and opened in How To Chopsticks, in real time">
-        <source src="assets/media/how-to-chopsticks-opening.mp4" type="video/mp4"></video></figure>
-      <div class="row">
-      <img class="sticks" src="assets/img/stick-red-lacquer.webp" alt="Red lacquer chopsticks" width="172" height="544"><img class="sticks" src="assets/img/stick-panda.webp" alt="Panda chopsticks" width="172" height="544"><img class="sticks" src="assets/img/stick-sakura.webp" alt="Sakura chopsticks" width="172" height="544"><img class="sticks" src="assets/img/stick-dragon.webp" alt="Golden dragon chopsticks" width="172" height="544"><img class="sticks" src="assets/img/stick-koi.webp" alt="Koi pond chopsticks" width="172" height="544"><img class="sticks" src="assets/img/stick-starfall.webp" alt="Falling stars chopsticks" width="172" height="544"><span class="more">+70 more</span></div></div>
-    <div class="shelf"><h3>Profile cards</h3><div class="row">
-      <img class="card" src="assets/img/card-tea.webp" alt="Tea time card" width="480" height="671"><img class="card" src="assets/img/card-picnic.webp" alt="Cherry picnic card" width="480" height="671"><img class="card" src="assets/img/card-harbour.webp" alt="Harbour card" width="480" height="671"><img class="card" src="assets/img/card-umbrellas.webp" alt="Paper umbrellas card" width="480" height="671"><span class="more">+47 more</span></div></div>
-    <div class="shelf"><h3>Claps</h3><div class="row">
-      <img class="clap" src="assets/img/clap-popper.svg" alt="Party popper clap" width="64" height="64"><img class="clap" src="assets/img/clap-crane.svg" alt="Paper crane clap" width="64" height="64"><img class="clap" src="assets/img/clap-whale.svg" alt="Ink whale clap" width="64" height="64"><img class="clap" src="assets/img/clap-panda.svg" alt="Bamboo panda clap" width="64" height="64"><img class="clap" src="assets/img/clap-leaves.svg" alt="Maple leaves clap" width="64" height="64"><img class="clap" src="assets/img/clap-lucky.svg" alt="Lucky cat clap" width="64" height="64"><span class="more">+49 more</span></div></div>
-    <div class="shelf"><h3>Hands</h3><div class="row">
-      <img class="hand" src="assets/img/hand-cat-shelf.webp" alt="Cat paw" width="76" height="76"><img class="hand" src="assets/img/hand-panda-shelf.webp" alt="Panda paw" width="76" height="76"><img class="hand" src="assets/img/hand-octopus-shelf.webp" alt="Octopus" width="76" height="76"><img class="hand" src="assets/img/hand-mitt-shelf.webp" alt="Oven mitt" width="76" height="76"><img class="hand" src="assets/img/hand-pig-shelf.webp" alt="Pig's trotter" width="76" height="76"><span class="more">+7 more</span></div></div>
-    <p class="many">and many more...</p>
-  </section>
-
-  <section class="block" id="see">
-    <h2>Watch it and see it on a phone</h2>
-    <div class="screens">
-      <figure class="watch"><video controls playsinline preload="none" poster="assets/media/how-to-chopsticks-ad-poster.webp" width="540" height="960" aria-label="How To Chopsticks, played in real time">
-        <source src="assets/media/how-to-chopsticks-ad.mp4" type="video/mp4"></video><figcaption>How To Chopsticks, played in real time</figcaption></figure>
-      <figure><img src="assets/img/store-feed-the-kid.webp" alt="Feed the kid: the robot hand brings a bite of sticky rice to the kid's mouth" width="540" height="960"></figure>
-      <figure><img src="assets/img/store-travel-to-new-places.webp" alt="Travel to new places: the map of places at the pond" width="540" height="960"></figure>
+    <div class="vault">
+      <figure class="opening"><figcaption>Open them yourself!</figcaption><div class="phone"><video controls playsinline preload="none" poster="assets/media/how-to-chopsticks-opening-poster.webp" width="540" height="960" aria-label="Falling stars chopsticks bought and opened in How To Chopsticks, in real time"><source src="assets/media/how-to-chopsticks-opening.mp4" type="video/mp4"></video></div></figure>
+      <div class="shelves">
+        <div class="shelf box"><h3>Chopsticks</h3><div class="row"><img class="sticks" src="assets/img/stick-red-lacquer.webp" alt="Red lacquer chopsticks" width="172" height="544"><img class="sticks" src="assets/img/stick-panda.webp" alt="Panda chopsticks" width="172" height="544"><img class="sticks" src="assets/img/stick-sakura.webp" alt="Sakura chopsticks" width="172" height="544"><img class="sticks" src="assets/img/stick-dragon.webp" alt="Golden dragon chopsticks" width="172" height="544"><img class="sticks" src="assets/img/stick-koi.webp" alt="Koi pond chopsticks" width="172" height="544"><img class="sticks" src="assets/img/stick-starfall.webp" alt="Falling stars chopsticks" width="172" height="544"><span class="more">+70 more</span></div></div>
+        <div class="shelf box"><h3>Profile cards</h3><div class="row"><img class="card" src="assets/img/card-tea.webp" alt="Tea time card" width="480" height="671"><img class="card" src="assets/img/card-picnic.webp" alt="Cherry picnic card" width="480" height="671"><img class="card" src="assets/img/card-harbour.webp" alt="Harbour card" width="480" height="671"><img class="card" src="assets/img/card-umbrellas.webp" alt="Paper umbrellas card" width="480" height="671"><span class="more">+47 more</span></div></div>
+        <div class="shelf box"><h3>Claps</h3><div class="row"><img class="clap" src="assets/img/clap-popper.svg" alt="Party popper clap" width="64" height="64"><img class="clap" src="assets/img/clap-crane.svg" alt="Paper crane clap" width="64" height="64"><img class="clap" src="assets/img/clap-whale.svg" alt="Ink whale clap" width="64" height="64"><img class="clap" src="assets/img/clap-panda.svg" alt="Bamboo panda clap" width="64" height="64"><img class="clap" src="assets/img/clap-leaves.svg" alt="Maple leaves clap" width="64" height="64"><img class="clap" src="assets/img/clap-lucky.svg" alt="Lucky cat clap" width="64" height="64"><span class="more">+49 more</span></div></div>
+        <div class="shelf box"><h3>Hands</h3><div class="row"><img class="hand" src="assets/img/hand-cat-shelf.webp" alt="Cat paw" width="76" height="76"><img class="hand" src="assets/img/hand-panda-shelf.webp" alt="Panda paw" width="76" height="76"><img class="hand" src="assets/img/hand-octopus-shelf.webp" alt="Octopus" width="76" height="76"><img class="hand" src="assets/img/hand-mitt-shelf.webp" alt="Oven mitt" width="76" height="76"><img class="hand" src="assets/img/hand-pig-shelf.webp" alt="Pig's trotter" width="76" height="76"><span class="more">+7 more</span></div></div>
+      </div>
     </div>
-  </section>
+    <p class="many">and many more...</p>
+  </div>
+</section>
 
-  <section class="block" id="parents">
-    <h2>Questions</h2>
+<section class="places" id="places">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">03 · Places</span><h2>From the kitchen to <em class="hot">New Year's Eve</em></h2><p>More than a hundred game levels across places on a map, with more on the way.</p></div>
+    <div class="map"><div class="place"><img src="assets/img/kitchen-badge.webp" alt="" width="180" height="180"><small>01</small>The kitchen</div><div class="place"><img src="assets/img/jungle-badge.webp" alt="" width="180" height="180"><small>02</small>The jungle</div><div class="place"><img src="assets/img/shops-badge.webp" alt="" width="180" height="180"><small>03</small>The shops</div><div class="place"><img src="assets/img/pond-badge.webp" alt="" width="180" height="180"><small>04</small>The pond</div><div class="place"><img src="assets/img/mountain-badge.webp" alt="" width="180" height="180"><small>05</small>The mountain</div><div class="place"><img src="assets/img/stage6-badge.webp" alt="" width="180" height="180"><small>06</small>The farm</div><div class="place"><img src="assets/img/stage7-badge.webp" alt="" width="180" height="180"><small>07</small>The farmhouse</div><div class="place"><img src="assets/img/stage8-badge.webp" alt="" width="180" height="180"><small>08</small>The summer festival</div><div class="place"><img src="assets/img/stage9-badge.webp" alt="" width="180" height="180"><small>09</small>The lantern night</div><div class="place"><img src="assets/img/stage10-badge.webp" alt="" width="180" height="180"><small>10</small>Into the city</div><div class="place"><img src="assets/img/stage11-badge.webp" alt="" width="180" height="180"><small>11</small>The hawker centre</div><div class="place"><img src="assets/img/stage12-badge.webp" alt="" width="180" height="180"><small>12</small>The harbour</div><div class="place"><img src="assets/img/stage13-badge.webp" alt="" width="180" height="180"><small>13</small>The first snow</div><div class="place"><img src="assets/img/stage14-badge.webp" alt="" width="180" height="180"><small>14</small>The hot springs</div><div class="place"><img src="assets/img/stage15-badge.webp" alt="" width="180" height="180"><small>15</small>New Year's Eve</div></div>
+  </div>
+</section>
+
+<section class="meet" id="meet">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">04 · Characters</span><h2>Meet the characters</h2></div>
+    <div class="cast">
+      <div class="who box"><div class="pic"><img src="assets/img/kid-tee.webp" alt="The kid: brown hair, a big smile, a green T-shirt" width="274" height="560"></div><h3>The kid<span class="num">01</span></h3><p>Always hungry, always happy to see you.</p></div>
+      <div class="who box"><div class="pic"><img src="assets/img/hand-robot.webp" alt="The robot hand: white, with dark joints and an orange cuff" width="743" height="939"></div><h3>The robot hand<span class="num">02</span></h3><p>New to chopsticks. Learning fast, with your help.</p></div>
+      <div class="who box"><div class="pic"><img src="assets/img/chef-sushi.webp" alt="The chef in a sushi coat, holding tongs" width="356" height="560"></div><h3>The chef<span class="num">03</span></h3><p>Cooks the beef and drops more into the wok.</p></div>
+      <div class="who box"><div class="pic"><img src="assets/img/baby-onesie.webp" alt="The baby in a blue onesie" width="300" height="560"></div><h3>The baby<span class="num">04</span></h3><p>Flies a toy plane about. Don't let it knock your bite off!</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="see" id="see">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">05 · Watch</span><h2>Watch it and see it on a phone</h2></div>
+    <div class="fan">
+      <div class="phone a"><img src="assets/img/store-feed-the-kid.webp" alt="Feed the kid: the robot hand brings a bite of sticky rice to the kid's mouth" width="540" height="960"></div>
+      <div class="phone b"><video controls playsinline preload="none" poster="assets/media/how-to-chopsticks-ad-poster.webp" width="540" height="960" aria-label="How To Chopsticks, played in real time"><source src="assets/media/how-to-chopsticks-ad.mp4" type="video/mp4"></video></div>
+      <div class="phone c"><img src="assets/img/store-travel-to-new-places.webp" alt="Travel to new places: the map of places at the pond" width="540" height="960"></div>
+    </div>
+    <figure style="margin:0"><figcaption>How To Chopsticks, played in real time</figcaption></figure>
+  </div>
+</section>
+
+<section class="qa-sec" id="parents">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">06 · For parents</span><h2>Questions</h2></div>
     <div class="qa">
       <div><h3>Who is it for?</h3><p>Players aged 13 and over (see our <a href="terms/">terms</a>).</p></div>
       <div><h3>Is it free?</h3><p>Yes, free to play. Coins, bundles, a monthly pass, unlimited lives and No Ads can be bought with real money.</p></div>
-      <div><h3>Are there ads?</h3><p>Sometimes a short ad after a game level is lost; No Ads removes them for good. Players can also choose to watch one for an extra life or a tip. Where the law allows, the ads are personalised; players can turn that off in the game's Settings.</p></div>
+      <div><h3>Are there ads?</h3><p>Sometimes a short ad between games, and a banner along the top of the garden; No Ads removes them for good. Players can also choose to watch one for an extra life or a tip. Where the law allows, the ads are personalised; players can turn that off in the game's Settings.</p></div>
       <div><h3>Can players talk to strangers?</h3><p>No. There is no chat and no way to message other players.</p></div>
       <div><h3>Does it need an account?</h3><p>No. It plays without signing in.</p></div>
       <div><h3>What does it collect?</h3><p>Read our <a href="privacy/">privacy policy</a>. This page has no trackers.</p></div>
       <div><h3>Who made it?</h3><p>Powered by CoffeeGames, a small studio in Singapore.</p></div>
     </div>
-  </section>
+  </div>
+</section>
+
+<section class="get" id="get">
+  <div class="wrap">
+    <h2><em class="hot">Play now.</em></h2>
+    <p>Free to play on Android and iPhone.</p>
+    <p class="stores"><a href="https://play.google.com/store/apps/details?id=com.howtochopsticks.app"><img src="assets/img/badge-google-play.png" alt="Get it on Google Play" width="564" height="168"></a><a href="https://apps.apple.com/app/id6816582939"><img src="assets/img/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a></p>
+  </div>
+</section>
 </main>
-<footer>
-  <dl class="facts">
-    <div><dt>Made by</dt><dd>Powered by CoffeeGames</dd></div>
-    <div><dt>Phones</dt><dd>Android and iPhone</dd></div>
-    <div><dt>Languages</dt><dd>English, <span lang="ja">日本語</span>, <span lang="de">Deutsch</span>, <span lang="zh-Hans">简体中文</span>, <span lang="zh-Hant">繁體中文</span>, <span lang="ko">한국어</span></dd></div>
-    <div><dt>Price</dt><dd>Free, with in-game purchases</dd></div>
-    <div><dt>Release</dt><dd>Out now</dd></div>
-  </dl>
-  <ul>
-    <li><a href="privacy/">Privacy policy</a></li>
-    <li><a href="terms/">Terms and conditions</a></li>
-    <li><a href="mailto:support@poweredbycoffeegames.com?subject=How%20To%20Chopsticks">Support: support@<wbr>poweredbycoffeegames.com</a></li>
-    <li><a href="../">Powered by CoffeeGames</a></li>
-  </ul>
-  <p>&copy; 2026 Powered by CoffeeGames Pte Ltd, Singapore</p>
+<footer class="foot">
+  <div class="wrap">
+    <dl class="facts">
+      <div><dt>Made by</dt><dd>Powered by CoffeeGames</dd></div>
+      <div><dt>Phones</dt><dd>Android and iPhone</dd></div>
+      <div><dt>Languages</dt><dd>English, <span lang="ja" class="nw">日本語</span>, <span lang="de">Deutsch</span>, <span lang="zh-Hans" class="nw">简体中文</span>, <span lang="zh-Hant" class="nw">繁體中文</span>, <span lang="ko" class="nw">한국어</span></dd></div>
+      <div><dt>Price</dt><dd>Free, with in-game purchases</dd></div>
+      <div><dt>Release</dt><dd>Out now</dd></div>
+    </dl>
+    <ul>
+      <li><a href="privacy/">Privacy policy</a></li>
+      <li><a href="terms/">Terms and conditions</a></li>
+      <li><a href="mailto:support@poweredbycoffeegames.com?subject=How%20To%20Chopsticks">Support: support@poweredbycoffeegames.com</a></li>
+      <li><a href="../">Powered by CoffeeGames</a></li>
+    </ul>
+    <p>&copy; 2026 Powered by CoffeeGames Pte. Ltd., Singapore</p>
+  </div>
 </footer>
 </body>
 </html>
