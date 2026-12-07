@@ -45,63 +45,74 @@
 }
 </script>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="gembites.css">
+<link rel="stylesheet" href="page.css">
 </head>
-<body class="gb">
-<main class="wrap gb-rich">
-  <nav class="top"><a href="../"><img src="../assets/logo.svg" alt="Powered by CoffeeGames, home"></a></nav>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-gem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10l4 5-9 11L3 9z"/><path d="M3 9h18M12 20 9 9l3-5 3 5z"/></symbol></svg>
 
-  <div class="gb-page">
+<!-- Top menu: the studio logo (home), then the section links. Menu names approved by Sheryl, 7 Dec 2026. -->
+<header class="nav">
+  <a class="brand" href="../"><img src="../assets/logo.svg" alt="Powered by CoffeeGames, home" width="278" height="106"></a>
+  <nav aria-label="On this page"><a href="#play">How to play</a><a href="#dishes">Dishes</a><a href="#daily">Daily Challenge</a><a href="#see">Screenshots</a><a href="#questions">Questions</a></nav>
+</header>
 
-  <!-- 1 · Top -->
-  <div class="gb-intro">
-    <div class="gb-hero" aria-hidden="true"><img class="gb-appicon" src="img/app-icon.webp" alt="" width="240" height="240"></div>
-    <h1>Gem Bites: Food Puzzle</h1>
-    <p>Sort sparkly gems into world food, starting from Singapore! Cosy, calm puzzles.</p>
-    <p class="status">Coming soon to Android and iPhone.</p>
-    <div class="stores page-stores"><span class="store">Google Play</span><span class="store">App Store</span></div>
+<main id="top">
+
+<!-- 1 · Top -->
+<section class="hero">
+  <div class="wrap">
+    <img class="appicon" src="img/app-icon.webp" alt="" width="240" height="240">
+    <span class="chip"><span class="dot"></span>Coming soon to Android and iPhone.</span>
+    <h1><em class="hot">Gem Bites:</em> <span class="nw">Food Puzzle</span></h1>
+    <p class="lede">Sort sparkly gems into world food, starting from Singapore! Cosy, calm puzzles.</p>
+    <p class="stores"><span class="store">Google Play</span><span class="store">App Store</span></p>
+    <div class="stage">
+      <!-- the ring: circle labels approved by Sheryl, 7 Dec 2026 -->
+      <div class="ring" aria-hidden="true"><span class="t" style="--a: 0deg"><span class="f"><span class="disc wide"><img src="img/dish-kaya-toast.webp" alt=""></span><b>Kaya Toast</b></span></span><span class="t" style="--a: 51deg"><span class="f"><span class="disc"><img src="img/daily-tanghulu.webp" alt=""></span><b>Daily Challenge</b></span></span><span class="t" style="--a: 103deg"><span class="f"><span class="disc fit"><img src="img/dish-chilli-crab.webp" alt=""></span><b>Chilli Crab</b></span></span><span class="t" style="--a: 154deg"><span class="f"><span class="disc wide"><img src="img/crew.webp" alt=""></span><b>Meet the crew</b></span></span><span class="t" style="--a: 206deg"><span class="f"><span class="disc fit"><img src="img/dish-ondeh-ondeh.webp" alt=""></span><b>Ondeh-Ondeh</b></span></span><span class="t" style="--a: 257deg"><span class="f"><span class="disc"><img src="img/festive-lunar-new-year-night.webp" alt=""></span><b>Festive seasons</b></span></span><span class="t" style="--a: 309deg"><span class="f"><span class="disc fit"><img src="img/dish-chendol.webp" alt=""></span><b>Chendol</b></span></span></div>
+      <!-- the phone: a slow slideshow of 4 finished dishes (approved by Sheryl, 7 Dec 2026). Alt texts: Freya's drafts, for Tyler to confirm.
+           Ice Kachang + Iced Gem Biscuits finished with their food notes; Potong Ice Cream + Sugarcane Juice on the win card (Sheryl, 7 Dec). -->
+      <div class="phone slides"><img src="img/gameplay-3-ice-kachang.webp" alt="The game on a phone: Level 19 Ice Kachang finished, with its food note" width="1080" height="1920"><img src="img/gameplay-4-potong-ice-cream-win-card.webp" alt="The game on a phone: Level 63 Potong Ice Cream won, on the win card with 3 stars" width="1080" height="1920"><img src="img/gameplay-5-iced-gem-biscuits.webp" alt="The game on a phone: Level 6 Iced Gem Biscuits finished, with its food note" width="1080" height="1920"><img src="img/gameplay-6-sugarcane-juice-win-card.webp" alt="The game on a phone: Level 38 Sugarcane Juice won, on the win card with 3 stars" width="1080" height="1920"></div>
+    </div>
   </div>
+</section>
+<div class="ticker">
+  <div class="clip"><div class="ticker-in" aria-hidden="true"><span>Tap<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Place<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Finish<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Cosy, calm puzzles<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>A food note for every dish<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Free to play<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Tap<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Place<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Finish<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Cosy, calm puzzles<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>A food note for every dish<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Free to play<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Tap<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Place<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Finish<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Cosy, calm puzzles<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>A food note for every dish<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Free to play<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Tap<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Place<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Finish<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Cosy, calm puzzles<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>A food note for every dish<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span><span>Free to play<svg class="ic" aria-hidden="true"><use href="#i-gem"></use></svg></span></div></div>
+</div>
 
-  <!-- 2 · How to play -->
-  <section id="play" aria-labelledby="play-title">
-    <h2 id="play-title">How to play</h2>
-    <ol class="gb-steps">
-      <li class="gb-step gb-card"><div class="gb-tile"><img class="gb-fill" src="img/step-tap.webp" alt="Gems on a bubble tea picture, raised and ready to tap" width="480" height="300"></div>
-        <div><h3>Tap</h3><p>Tap a group of same-colour gems to pick them up.</p></div></li>
-      <li class="gb-step gb-card"><div class="gb-tile"><img src="img/step-place.webp" alt="A bubble tea picture half sorted, with three gems parked in the tray" width="300" height="300" loading="lazy"></div>
-        <div><h3>Place</h3><p>Drop them where that colour belongs. Park extras in your tray while you plan.</p></div></li>
-      <li class="gb-step gb-card"><div class="gb-tile"><img src="img/step-finish.webp" alt="The bubble tea picture finished" width="300" height="300" loading="lazy"></div>
-        <div><h3>Finish</h3><p>Complete the picture before the timer runs out, and watch the dish come to life.</p></div></li>
+<!-- 2 · How to play -->
+<section class="play" id="play" aria-labelledby="play-title">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">01</span><h2 id="play-title">How to play</h2></div>
+    <ol class="tl">
+      <li><span class="node box"><img src="img/step-tap.webp" alt="Gems on a bubble tea picture, raised and ready to tap" width="480" height="300"></span><span class="n">01</span><h3>Tap</h3><p>Tap a group of same-colour gems to pick them up.</p></li>
+      <li><span class="node box"><img src="img/step-place.webp" alt="A bubble tea picture half sorted, with three gems parked in the tray" width="300" height="300" loading="lazy"></span><span class="n">02</span><h3>Place</h3><p>Drop them where that colour belongs. Park extras in your tray while you plan.</p></li>
+      <li><span class="node box"><img src="img/step-finish.webp" alt="The bubble tea picture finished" width="300" height="300" loading="lazy"></span><span class="n">03</span><h3>Finish</h3><p>Complete the picture before the timer runs out, and watch the dish come to life.</p></li>
     </ol>
-  </section>
+  </div>
+</section>
 
-  <!-- 3 · Dishes you'll find -->
-  <section id="dishes" aria-labelledby="dishes-title">
-    <h2 id="dishes-title">Dishes you'll find</h2>
-    <p class="gb-sub">Every level hides a dish, starting from Singapore's hawker centres, kopitiams and kueh stalls. Each one comes with a short food note.</p>
-    <ul class="gb-dishes">
-      <li class="gb-dish gb-card"><div class="gb-tile"><img src="img/dish-kaya-toast.webp" alt="Gem Bites level: kaya toast made of gems" width="640" height="320" loading="lazy"></div>
-        <div><h3>Kaya Toast</h3><p>A classic Singapore breakfast: toasted bread with sweet coconut jam known as kaya and a thick slab of cold butter.</p></div></li>
-      <li class="gb-dish gb-card"><div class="gb-tile"><img src="img/dish-carrot-cake.webp" alt="Gem Bites level: a plate of carrot cake, white and black, made of gems" width="520" height="520" loading="lazy"></div>
-        <div><h3>Carrot Cake (Chai Tow Kway)</h3><p>Chai Tow Kway: steamed radish and rice-flour cake, cubed and wok-fried with egg, served white or black with dark sweet sauce.</p></div></li>
-      <li class="gb-dish gb-card"><div class="gb-tile"><img src="img/dish-chilli-crab.webp" alt="Gem Bites level: chilli crab made of gems" width="600" height="440" loading="lazy"></div>
-        <div><h3>Chilli Crab</h3><p>Singapore's iconic chilli crab: mud crab in a thick, sweet and spicy tomato-chilli gravy with egg. Best with fried mantou buns.</p></div></li>
-      <li class="gb-dish gb-card"><div class="gb-tile"><img src="img/dish-ondeh-ondeh.webp" alt="Gem Bites level: ondeh-ondeh made of gems" width="560" height="540" loading="lazy"></div>
-        <div><h3>Ondeh-Ondeh</h3><p>Chewy green rice balls rolled in fresh coconut that burst with melted gula melaka. A classic Nyonya and Malay kueh in Singapore.</p></div></li>
-      <li class="gb-dish gb-card"><div class="gb-tile"><img src="img/dish-chendol.webp" alt="Gem Bites level: a bowl of chendol made of gems" width="600" height="520" loading="lazy"></div>
-        <div><h3>Chendol</h3><p>Shaved ice drenched in caramel-like palm sugar syrup (gula melaka) and coconut milk, piled with green pandan jelly and red beans.</p></div></li>
-      <li class="gb-dish gb-card"><div class="gb-tile"><img src="img/dish-bandung.webp" alt="Gem Bites level: a glass of bandung made of gems" width="340" height="400" loading="lazy"></div>
-        <div><h3>Bandung</h3><p>Bright pink rose syrup stirred into evaporated milk. A sweet favourite at kopitiams and hawker centres.</p></div></li>
+<!-- 3 · Dishes you'll find -->
+<section class="dishes" id="dishes" aria-labelledby="dishes-title">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">02</span><h2 id="dishes-title">Dishes you'll find</h2><p>Every level hides a dish, starting from Singapore's hawker centres, kopitiams and kueh stalls. Each one comes with a short food note.</p></div>
+    <ul class="cast">
+      <li class="who box"><div class="pic"><img src="img/dish-kaya-toast.webp" alt="Gem Bites level: kaya toast made of gems" width="640" height="320" loading="lazy"></div><h3>Kaya Toast<span class="num">01</span></h3><p>A classic Singapore breakfast: toasted bread with sweet coconut jam known as kaya and a thick slab of cold butter.</p></li>
+      <li class="who box"><div class="pic"><img src="img/dish-carrot-cake.webp" alt="Gem Bites level: a plate of carrot cake, white and black, made of gems" width="520" height="520" loading="lazy"></div><h3>Carrot Cake (Chai Tow Kway)<span class="num">02</span></h3><p>Chai Tow Kway: steamed radish and rice-flour cake, cubed and wok-fried with egg, served white or black with dark sweet sauce.</p></li>
+      <li class="who box"><div class="pic"><img src="img/dish-chilli-crab.webp" alt="Gem Bites level: chilli crab made of gems" width="600" height="440" loading="lazy"></div><h3>Chilli Crab<span class="num">03</span></h3><p>Singapore's iconic chilli crab: mud crab in a thick, sweet and spicy tomato-chilli gravy with egg. Best with fried mantou buns.</p></li>
+      <li class="who box"><div class="pic"><img src="img/dish-ondeh-ondeh.webp" alt="Gem Bites level: ondeh-ondeh made of gems" width="560" height="540" loading="lazy"></div><h3>Ondeh-Ondeh<span class="num">04</span></h3><p>Chewy green rice balls rolled in fresh coconut that burst with melted gula melaka. A classic Nyonya and Malay kueh in Singapore.</p></li>
+      <li class="who box"><div class="pic"><img src="img/dish-chendol.webp" alt="Gem Bites level: a bowl of chendol made of gems" width="600" height="520" loading="lazy"></div><h3>Chendol<span class="num">05</span></h3><p>Shaved ice drenched in caramel-like palm sugar syrup (gula melaka) and coconut milk, piled with green pandan jelly and red beans.</p></li>
+      <li class="who box"><div class="pic"><img src="img/dish-bandung.webp" alt="Gem Bites level: a glass of bandung made of gems" width="340" height="400" loading="lazy"></div><h3>Bandung<span class="num">06</span></h3><p>Bright pink rose syrup stirred into evaporated milk. A sweet favourite at kopitiams and hawker centres.</p></li>
     </ul>
-  </section>
+  </div>
+</section>
 
-  <!-- 4 · A new picture every day -->
-  <section id="daily" aria-labelledby="daily-title">
-    <h2 id="daily-title">A new picture every day</h2>
-    <div class="gb-daily">
-      <div class="gb-card">
-        <div class="gb-trio">
+<!-- 4 · A new picture every day -->
+<section class="daily" id="daily" aria-labelledby="daily-title">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">03</span><h2 id="daily-title">A new picture every day</h2></div>
+    <div class="pair">
+      <div class="box">
+        <div class="trio">
           <img src="img/daily-croissant.webp" alt="Daily Challenge picture: a croissant" width="600" height="600" loading="lazy">
           <img src="img/daily-tanghulu.webp" alt="Daily Challenge picture: tanghulu, candied fruit on sticks" width="600" height="600" loading="lazy">
           <img src="img/daily-tamales.webp" alt="Daily Challenge picture: a plate of tamales" width="600" height="600" loading="lazy">
@@ -109,8 +120,8 @@
         <h3>Daily Challenge</h3>
         <p>A big food picture from around the world, every day.</p>
       </div>
-      <div class="gb-card">
-        <div class="gb-quad">
+      <div class="box">
+        <div class="quad">
           <img src="img/festive-christmas-day.webp" alt="Christmas by day: the Gem Bites kopitiam with a wreath, gifts and the crew in festive hats" width="720" height="1015" loading="lazy">
           <img src="img/festive-christmas-night.webp" alt="Christmas by night: the Gem Bites night market with a tree, snow and the crew in festive hats" width="720" height="1015" loading="lazy">
           <img src="img/festive-lunar-new-year-day.webp" alt="Lunar New Year by day: the Gem Bites kopitiam with lanterns, mandarin oranges and the crew in festive clothes" width="720" height="1015" loading="lazy">
@@ -120,44 +131,48 @@
         <p>Christmas in December and Lunar New Year in February bring their own home scene, music and dishes.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- 5 · See it on a phone -->
-  <section id="see" aria-labelledby="see-title">
-    <h2 id="see-title">See it on a phone</h2>
-    <div class="gb-screens gb-no-trailer">
-      <figure><img src="img/store-1-night-market.webp" alt="Welcome to Gem Bites Night Market! The home screen, with the crew at their stalls" width="540" height="960" loading="lazy"></figure>
-      <figure><img src="img/store-2-tap-sort-match.webp" alt="Tap, Sort and Match! A bubble tea picture being sorted" width="540" height="960" loading="lazy"></figure>
-      <figure><img src="img/store-3-dish-comes-alive.webp" alt="Watch every dish come alive. Chendol, picture complete, with its food note" width="540" height="960" loading="lazy"></figure>
-      <figure><img src="img/store-5-makan-your-way.webp" alt="Makan your way through Singapore: the Collection's Food page, 12 of 23 dishes collected" width="540" height="960" loading="lazy"></figure>
+<!-- 5 · See it on a phone -->
+<section class="see" id="see" aria-labelledby="see-title">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">04</span><h2 id="see-title">See it on a phone</h2></div>
+    <div class="fan">
+      <div class="phone a"><img src="img/store-1-night-market.webp" alt="Welcome to Gem Bites Night Market! The home screen, with the crew at their stalls" width="540" height="960" loading="lazy"></div>
+      <div class="phone b"><img src="img/store-2-tap-sort-match.webp" alt="Tap, Sort and Match! A bubble tea picture being sorted" width="540" height="960" loading="lazy"></div>
+      <div class="phone c"><img src="img/store-3-dish-comes-alive.webp" alt="Watch every dish come alive. Chendol, picture complete, with its food note" width="540" height="960" loading="lazy"></div>
+      <div class="phone d"><img src="img/store-5-makan-your-way.webp" alt="Makan your way through Singapore: the Collection's Food page, 12 of 23 dishes collected" width="540" height="960" loading="lazy"></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- 6 · Questions -->
-  <section class="gb-faq" id="questions" aria-labelledby="faq-title">
-    <h2 id="faq-title">Questions</h2>
-    <div class="sheet">
-      <div class="qa"><h3>What is Gem Bites: Food Puzzle?</h3><p>A cosy puzzle game where you sort sparkly gems into pixel-art food pictures, starting from Singapore's hawker centres, kopitiams and kueh stalls.</p></div>
-      <div class="qa"><h3>How do you play?</h3><p>Tap a group of same-colour gems, place them where that colour belongs, park extras in your tray, and finish the picture before the timer runs out.</p></div>
-      <div class="qa"><h3>Is it free?</h3><p>Yes. Gem Bites is free to play, with ads and optional in-app purchases.</p></div>
-      <div class="qa"><h3>Which phones can play it?</h3><p>Both: Android phones on Google Play, and iPhones on the App Store.</p></div>
-      <div class="qa"><h3>Who makes Gem Bites?</h3><p>Powered by CoffeeGames, a small game studio in Singapore.</p></div>
+<!-- 6 · Questions (#questions: both stores' support link points here) -->
+<section class="qa-sec" id="questions" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">05</span><h2 id="faq-title">Questions</h2></div>
+    <div class="qa">
+      <div><h3>What is Gem Bites: Food Puzzle?</h3><p>A cosy puzzle game where you sort sparkly gems into pixel-art food pictures, starting from Singapore's hawker centres, kopitiams and kueh stalls.</p></div>
+      <div><h3>How do you play?</h3><p>Tap a group of same-colour gems, place them where that colour belongs, park extras in your tray, and finish the picture before the timer runs out.</p></div>
+      <div><h3>Is it free?</h3><p>Yes. Gem Bites is free to play, with ads and optional in-app purchases.</p></div>
+      <div><h3>Which phones can play it?</h3><p>Both: Android phones on Google Play, and iPhones on the App Store.</p></div>
+      <div><h3>Who makes Gem Bites?</h3><p>Powered by CoffeeGames, a small game studio in Singapore.</p></div>
     </div>
-  </section>
+    <img class="crew" src="img/crew.webp" alt="" width="491" height="200" loading="lazy">
+  </div>
+</section>
+</main>
 
-  <!-- 7 · Privacy + support -->
-  <div class="gb-end">
-    <ul class="links">
+<!-- 7 · Privacy + support -->
+<footer class="foot">
+  <div class="wrap">
+    <ul>
       <li><a href="privacy/">Privacy policy</a></li>
       <li><a href="terms/">Terms and conditions</a></li>
       <li><a href="mailto:support@poweredbycoffeegames.com?subject=Gem%20Bites">Support: support@<wbr>poweredbycoffeegames.com</a></li>
     </ul>
-    <img class="gb-crew" src="img/crew.webp" alt="" width="300" height="122" loading="lazy">
+    <p>&copy; 2026 Powered by CoffeeGames Pte. Ltd., Singapore</p>
   </div>
-
-  </div>
-  <div class="dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-  <footer><p>&copy; 2026 Powered by CoffeeGames Pte. Ltd., Singapore</p></footer>
-</main>
+</footer>
 </body>
 </html>

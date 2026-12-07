@@ -1,0 +1,229 @@
+/* Gem Bites pages: the dark look, modelled on the How To Chopsticks page (layout, dark background, the orbiting ring).
+   Gem Bites' own colours: kopi gold #DEAB31, amethyst purple #9C66EB, coral #E36B5A.
+   Font: M PLUS Rounded 1c, SIL OFL 1.1 (fonts/OFL-m-plus-rounded-1c.txt), Latin subset, served from this folder.
+   Art: our own approved Gem Bites art. Every rule lives in this folder; nothing outside gembites/ is changed. */
+@font-face { font-family: 'M PLUS Rounded 1c'; font-weight: 500; font-display: swap; src: url(fonts/m-plus-rounded-1c-latin-500-normal.woff2) format('woff2'); }
+@font-face { font-family: 'M PLUS Rounded 1c'; font-weight: 800; font-display: swap; src: url(fonts/m-plus-rounded-1c-latin-800-normal.woff2) format('woff2'); }
+
+:root {
+  --bg: #23100F; --bg2: #2F1517; --cream: #FFF6E6; --ink: #2A1B2E; --edge: #1A0B0E;
+  --gold: #DEAB31;    /* kopi gold: the app icon's background */
+  --purple: #9C66EB;  /* amethyst purple: the kopi cup */
+  --coral: #E36B5A;   /* coral: the "Gem Bites" title */
+  --text: #FFF3EA; --muted: #E9C3B8; --line: rgba(255, 236, 226, .12); --line2: rgba(255, 236, 226, .22); --max: 1180px; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 500 17px/1.6 'M PLUS Rounded 1c', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; overflow-wrap: anywhere; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3 { font-weight: 800; line-height: 1.05; letter-spacing: -.02em; margin: 0; }
+p { margin: 0; }
+.ic { width: 20px; height: 20px; flex: none; }
+.wrap { width: min(var(--max), 100% - 48px); margin-inline: auto; }
+main { position: relative; isolation: isolate; overflow-x: clip; }
+/* the faint wave pattern, in amethyst */
+main::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%239C66EB' stroke-opacity='.07'%3E%3Cpath d='M0 24a24 24 0 0 1 48 0M8 24a16 16 0 0 1 32 0M16 24a8 8 0 0 1 16 0'/%3E%3Cpath d='M-24 12a24 24 0 0 1 48 0M-16 12a16 16 0 0 1 32 0M-8 12a8 8 0 0 1 16 0'/%3E%3Cpath d='M24 12a24 24 0 0 1 48 0M32 12a16 16 0 0 1 32 0M40 12a8 8 0 0 1 16 0'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 48px 24px;
+  -webkit-mask-image: linear-gradient(180deg, #000, rgba(0, 0, 0, .5) 30%, rgba(0, 0, 0, .5) 85%, transparent);
+  mask-image: linear-gradient(180deg, #000, rgba(0, 0, 0, .5) 30%, rgba(0, 0, 0, .5) 85%, transparent); }
+section { scroll-margin-top: 80px; }
+
+/* top menu: the studio logo (links home) + the section links */
+.nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 26px; height: 68px; padding: 0 max(24px, (100% - var(--max)) / 2);
+  background: rgba(35, 16, 15, .8); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.brand img { height: 38px; width: auto; display: block; }
+.nav nav { display: flex; gap: 20px; margin-left: auto; font-size: 15px; color: var(--muted); }
+.nav nav a:hover { color: var(--text); }
+
+.chip { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; border-radius: 999px; font-size: 13px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
+  background: rgba(255, 246, 230, .07); box-shadow: 0 0 0 1px var(--line2) inset; color: var(--muted); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(222, 171, 49, .22); flex: none; }
+/* the plain store labels (no badges until the game is live) */
+.stores { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin: 0; }
+.store { display: inline-flex; align-items: center; height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 800; font-size: 16px; color: var(--text);
+  background: rgba(255, 246, 230, .05); border: 2px solid var(--line2); }
+.eyebrow { font-size: 13px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.head { text-align: center; margin-bottom: 46px; }
+.head h2 { font-size: clamp(34px, 4.2vw, 56px); margin-top: 10px; }
+.head p { color: var(--muted); max-width: 620px; margin: 14px auto 0; font-size: 18px; }
+em.hot { font-style: normal; background: linear-gradient(90deg, var(--gold), var(--coral) 50%, var(--purple)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.box { background: var(--cream); color: var(--ink); border: 4px solid var(--edge); border-radius: 24px; box-shadow: inset 0 -6px 0 rgba(42, 27, 46, .07), 0 8px 0 rgba(0, 0, 0, .35); }
+.num { font-weight: 800; line-height: .8; color: transparent; -webkit-text-stroke: 1.5px currentColor; }
+.phone { position: absolute; aspect-ratio: 9 / 16; border-radius: 34px; padding: 8px; background: var(--edge); border: 3px solid #3a1d20; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .8); }
+.phone img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 26px; }
+@property --spin { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+@keyframes ringspin { to { --spin: 360deg; } }
+@property --slide { syntax: '<percentage>'; inherits: false; initial-value: 0%; }
+@keyframes tick { to { --slide: -50%; } }
+
+/* 1 · Top: the words, then the phone with the ring of dishes and features orbiting it */
+.hero { position: relative; overflow: hidden; text-align: center; padding: 46px 0 0; }
+.hero::before { content: ''; position: absolute; inset: 0; pointer-events: none; background:
+  radial-gradient(42% 42% at 50% 74%, rgba(227, 107, 90, .34), transparent 70%),
+  radial-gradient(30% 30% at 28% 86%, rgba(156, 102, 235, .22), transparent 70%),
+  radial-gradient(30% 30% at 74% 88%, rgba(222, 171, 49, .16), transparent 70%); }
+.hero .wrap { position: relative; }
+.appicon { display: block; width: 88px; height: 88px; margin: 0 auto 18px; border-radius: 22.5%; border: 3px solid var(--edge); box-shadow: 0 0 0 3px var(--cream), 0 12px 20px -6px rgba(0, 0, 0, .7); }
+.hero h1 { font-size: clamp(42px, 7.6vw, 104px); line-height: .95; letter-spacing: -.035em; margin: 20px auto 18px; }
+.hero h1 .nw { white-space: nowrap; }
+.hero .lede { font-size: 20px; color: var(--muted); max-width: 560px; margin: 0 auto 26px; }
+.stage { --pad: 70px; --w: min(620px, 84vw); position: relative; width: var(--w); aspect-ratio: 1; margin: 34px auto 0; }
+.ring { position: absolute; border-radius: 50%; border: 2px dashed rgba(156, 102, 235, .38); z-index: 2; inset: var(--pad); --r: calc(var(--w) / -2 + var(--pad)); }
+.ring .t { position: absolute; left: 50%; top: 50%; width: 96px; height: 96px; margin: -48px;
+  transform: rotate(calc(var(--a) + var(--spin))) translateY(var(--r)) rotate(calc((var(--a) + var(--spin)) * -1)); animation: ringspin 70s linear infinite; }
+.ring .f { position: relative; display: block; width: 100%; height: 100%; }
+.ring .disc { display: grid; place-items: center; width: 100%; height: 100%; overflow: hidden; border-radius: 50%; border: 3px solid var(--edge); background: var(--cream); box-shadow: 0 0 0 3px var(--cream), 0 12px 20px -6px rgba(0, 0, 0, .7); }
+.ring .disc img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ring .disc.fit img { width: 74%; height: 74%; object-fit: contain; }
+.ring .disc.wide img { width: 90%; height: 90%; object-fit: contain; }
+.ring .f b { position: absolute; left: 50%; top: 100%; transform: translate(-50%, -10px); white-space: nowrap; font-size: 13px; font-weight: 800; line-height: 1;
+  color: var(--edge); background: var(--coral); border: 2px solid var(--edge); border-radius: 999px; padding: 5px 10px; }
+.stage .phone { width: 32%; left: 34%; top: 22%; z-index: 1; }
+/* the phone's slideshow: 4 finished dishes, 5 s each, a soft cross-fade (one 20 s loop). Without motion, the first stays. */
+@keyframes slide { 0% { opacity: 0; } 3%, 25% { opacity: 1; } 28%, 100% { opacity: 0; } }
+.phone.slides img { position: absolute; top: 8px; left: 8px; width: calc(100% - 16px); height: calc(100% - 16px); opacity: 0; animation: slide 20s linear infinite; }
+.phone.slides img:nth-child(1) { opacity: 1; animation-delay: -.6s; }
+.phone.slides img:nth-child(2) { animation-delay: 4.4s; }
+.phone.slides img:nth-child(3) { animation-delay: 9.4s; }
+.phone.slides img:nth-child(4) { animation-delay: 14.4s; }
+
+/* the moving strip under the top */
+.ticker { position: relative; border-block: 1px solid var(--line); background: rgba(26, 11, 14, .7); padding: 20px 0 18px; }
+.ticker .clip { overflow: hidden; white-space: nowrap; }
+/* the words 4 times over (moving half the strip = 2 rounds), so there is no gap at the end even on very wide screens; 80 s keeps the old speed */
+.ticker-in { display: inline-flex; transform: translateX(var(--slide)); animation: tick 80s linear infinite; }
+.ticker span { display: inline-flex; align-items: center; gap: 44px; padding-right: 44px; font-size: 24px; font-weight: 800; color: var(--muted); }
+.ticker .ic { width: 22px; height: 22px; color: var(--gold); }
+
+/* 2 · How to play */
+.play { padding: 100px 0 40px; }
+.tl { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; position: relative; text-align: center; }
+.tl::before { content: ''; position: absolute; top: 74px; left: 17%; right: 17%; border-top: 3px dashed rgba(156, 102, 235, .45); }
+.tl .node { position: relative; width: 148px; height: 148px; margin: 0 auto 22px; border-radius: 50%; display: grid; place-items: center; overflow: hidden; background: #F4E3C8; }
+.tl .node img { width: 100%; height: 100%; object-fit: cover; }
+.tl .n { display: block; color: var(--gold); font-weight: 800; letter-spacing: .1em; font-size: 14px; margin-bottom: 4px; }
+.tl h3 { font-size: 26px; margin-bottom: 6px; }
+.tl p { color: var(--muted); max-width: 280px; margin: 0 auto; }
+
+/* 3 · Dishes you'll find */
+.dishes { padding: 100px 0 40px; }
+.cast { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.who { position: relative; padding: 20px 20px 24px; transition: transform .2s; }
+.who:hover { transform: translateY(-4px) rotate(-.6deg); }
+.who .pic { height: 200px; display: grid; place-items: center; border-radius: 16px; background: radial-gradient(70% 70% at 50% 60%, #FFF0C9, #F8E4C4 70%); margin-bottom: 16px; padding: 18px; }
+.who .pic img { max-height: 164px; width: auto; image-rendering: pixelated; }
+.who h3 { font-size: 22px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.who .num { font-size: 34px; color: var(--coral); flex: none; }
+.who p { color: #5B4F63; font-size: 15.5px; }
+
+/* 4 · A new picture every day */
+.daily { padding: 100px 0 40px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.pair .box { padding: 18px 18px 22px; }
+.pair h3 { font-size: 22px; margin: 16px 0 6px; }
+.pair p { color: #5B4F63; font-size: 15.5px; }
+.trio, .quad { display: grid; gap: 10px; }
+.trio { grid-template-columns: repeat(3, 1fr); }
+.quad { grid-template-columns: repeat(4, 1fr); }
+.trio img, .quad img { display: block; width: 100%; height: auto; border-radius: 14px; border: 3px solid var(--edge); }
+.trio img { image-rendering: pixelated; }
+
+/* 5 · See it on a phone: the 4 store screenshots, fanned */
+.see { padding: 100px 0 40px; }
+.fan { position: relative; aspect-ratio: 1000 / 600; max-width: 1000px; margin: 0 auto; }
+.fan .phone { width: 23%; top: 50%; border-radius: 30px; padding: 7px; }
+.fan .phone img { border-radius: 23px; }
+.fan .a { left: 2%; translate: 0 -48%; rotate: -8deg; }
+.fan .b { left: 26.5%; translate: 0 -52%; rotate: -2.5deg; z-index: 2; }
+.fan .c { left: 50.5%; translate: 0 -52%; rotate: 2.5deg; z-index: 2; }
+.fan .d { left: 75%; translate: 0 -48%; rotate: 8deg; }
+
+/* 6 · Questions */
+.qa-sec { padding: 100px 0 40px; }
+.qa { columns: 2; column-gap: 16px; }
+.qa > div { break-inside: avoid; margin-bottom: 16px; padding: 24px 26px; border-radius: 22px; background: rgba(255, 246, 230, .04); box-shadow: 0 0 0 1px var(--line) inset; }
+.qa h3 { font-size: 19px; margin-bottom: 6px; letter-spacing: 0; }
+.qa p { color: var(--muted); }
+
+/* 7 · The crew + privacy, terms and support */
+.crew { display: block; width: min(300px, 80%); height: auto; margin: 70px auto 0;
+  filter: drop-shadow(0 0 1.5px rgba(255, 246, 230, .7)) drop-shadow(0 0 10px rgba(255, 246, 230, .22)); }
+.foot { border-top: 1px solid var(--line); margin-top: 40px; padding: 40px 0 52px; color: var(--muted); font-size: 14px; }
+.foot ul { list-style: none; margin: 0 0 18px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 26px; }
+.foot ul a { color: var(--text); }
+.foot ul a:hover { color: var(--gold); }
+
+@media (max-width: 980px) {
+  .cast { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pair { grid-template-columns: 1fr; max-width: 640px; margin: 0 auto; }
+}
+@media (max-width: 760px) {
+  .nav { height: 60px; gap: 12px; }
+  .nav nav { display: none; }
+  .brand img { height: 32px; }
+  .tl { grid-template-columns: 1fr; gap: 26px; text-align: left; }
+  .tl li { display: grid; grid-template-columns: 104px 1fr; column-gap: 18px; align-items: center; }
+  .tl .node { width: 104px; height: 104px; margin: 0; grid-row: 1 / span 3; }
+  .tl p { margin: 0; }
+  .tl::before { display: none; }
+  .qa { columns: 1; }
+  /* phones: the 4 screenshots two by two, tilted a little */
+  .fan { aspect-ratio: auto; max-width: 520px; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 16px; }
+  .fan .phone { position: relative; width: auto; top: auto; left: auto; translate: none; border-radius: 24px; padding: 6px; }
+  .fan .phone img { border-radius: 18px; }
+  .fan .a, .fan .c { rotate: -2.5deg; }
+  .fan .b, .fan .d { rotate: 2.5deg; }
+}
+@media (max-width: 620px) {
+  .cast { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .stage { --pad: 52px; --w: 90vw; }
+  .ring .t { width: 58px; height: 58px; margin: -29px; }
+  .ring .f b { font-size: 10px; padding: 3px 7px; transform: translate(-50%, -6px); }
+  .ticker span { font-size: 19px; gap: 30px; padding-right: 30px; }
+  .hero .lede { font-size: 18px; }
+  .who .pic { height: 150px; padding: 14px; }
+  .who .pic img { max-height: 118px; }
+  .trio, .quad { gap: 6px; }
+  .quad { grid-template-columns: repeat(2, 1fr); }
+  .play, .dishes, .daily, .see, .qa-sec { padding-top: 76px; }
+}
+@media (prefers-reduced-motion: reduce) { .ring .t, .ticker-in, .phone.slides img { animation: none; } * { transition: none !important; } }
+
+/* The privacy policy and the terms (modelled on How To Chopsticks' privacy page): the same top menu and foot,
+   the words in one column. Only the look changes; the words stay as they are. */
+.legal main::before { inset: 0 0 auto; height: 420px;
+  -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, .7), transparent); mask-image: linear-gradient(180deg, rgba(0, 0, 0, .7), transparent); }
+.legal .nav nav a[aria-current] { color: var(--text); box-shadow: 0 2px 0 var(--gold); }
+.legal :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+.policy { width: min(760px, 100% - 48px); margin-inline: auto; padding: 72px 0 96px; line-height: 1.7; }
+.policy h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.1; }
+.policy .updated { display: inline-block; margin: 18px 0 36px; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 800; letter-spacing: .04em;
+  color: var(--muted); background: rgba(255, 246, 230, .07); box-shadow: 0 0 0 1px var(--line2) inset; }
+.policy h2 { font-size: clamp(22px, 2.6vw, 28px); line-height: 1.1; margin: 52px 0 14px; padding-top: 22px; border-top: 1px solid var(--line); scroll-margin-top: 84px; }
+.policy h2::before { content: ''; display: block; width: 36px; height: 4px; border-radius: 2px; margin: -24px 0 22px; background: var(--coral); }
+.policy h3 { font-size: 19px; letter-spacing: 0; margin: 30px 0 10px; color: var(--gold); }
+.policy p, .policy ul { margin: 0 0 16px; color: var(--muted); }
+.policy strong { color: var(--text); }
+.policy ul { padding-left: 22px; }
+.policy li { margin-bottom: 8px; }
+.policy li::marker { color: var(--coral); }
+.policy a { color: var(--gold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.policy a:hover { color: var(--text); }
+.policy .summary { list-style: none; padding: 26px 28px; border-radius: 22px; background: var(--bg2); box-shadow: 0 0 0 1px var(--line2) inset; color: var(--text); }
+.policy .summary li { position: relative; padding-left: 28px; margin-bottom: 12px; }
+.policy .summary li:last-child { margin-bottom: 0; }
+.policy .summary li::before { content: ''; position: absolute; left: 0; top: .55em; width: 12px; height: 7px; border: solid var(--gold); border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+.legal .foot { margin-top: 0; }
+@media (max-width: 760px) {
+  .legal .nav nav { display: flex; gap: 14px; font-size: 14px; }
+  .policy { padding: 48px 0 72px; }
+  .policy .summary { padding: 20px 18px; }
+}
+@media (max-width: 400px) {
+  .legal .nav { gap: 10px; }
+  .legal .brand img { height: 28px; }
+  .legal .nav nav { gap: 12px; font-size: 13px; }
+}
