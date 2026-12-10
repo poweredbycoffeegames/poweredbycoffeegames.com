@@ -109,6 +109,7 @@ em.hot { font-style: normal; background: linear-gradient(90deg, var(--gold), var
 
 .ticker { position: relative; border-block: 1px solid var(--line); background: rgba(26, 11, 14, .7); padding: 22px 0 18px; }
 .ticker .rest { position: absolute; left: 6%; width: 88%; top: -24px; height: auto; pointer-events: none; z-index: 2; }
+@media (min-width: 981px) { .ticker .rest { top: calc(100% - 22px); } }
 .ticker .clip { overflow: hidden; white-space: nowrap; }
 .ticker-in { display: inline-flex; transform: translateX(var(--slide)); animation: tick 40s linear infinite; }
 .ticker span { display: inline-flex; align-items: center; gap: 44px; padding-right: 44px; font-size: 24px; font-weight: 800; color: var(--muted); }
