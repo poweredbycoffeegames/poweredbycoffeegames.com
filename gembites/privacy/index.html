@@ -29,7 +29,6 @@
     <li>Ads come from Google AdMob, which uses some technical data from your device.</li>
     <li>Crash reports and app statistics (Google Firebase) help us fix problems and improve the game. They use random IDs, never your name, email or phone number.</li>
     <li>Purchases are handled by Google Play or Apple's App Store. We never see your card or bank details. RevenueCat keeps a record of each purchase for us.</li>
-    <li>A small server of ours checks purchases for refunds. It knows you only by a random player ID, never your name.</li>
     <li>Morning reminders (only if you turn them on) are set up on your phone by the game. Nothing about them is sent to us.</li>
     <li>We don't sell your personal data.</li>
   </ul>
@@ -56,42 +55,13 @@
 
   <h2>Purchases</h2>
   <p>In-app purchases are processed by Google Play or Apple's App Store. We receive a record that a purchase happened so we can give you what you bought and restore it. We never receive your card or bank details.</p>
-  <p>At the next check-in after a purchase, our server asks Google Play whether the purchase is real. If Google says twice, at least an hour apart, that it doesn't exist, what it gave is taken back.</p>
+  <p>When Google Play tells the game a purchase is complete, the game gives you what you bought, and RevenueCat keeps a record of it for us.</p>
     <p>One-time purchases you still own, such as No Ads Only, come back by themselves when you reinstall the game on the same Google account or Apple ID. If they don't, tap Restore Purchases in the Shop.</p>
   <h3>RevenueCat</h3>
   <p>RevenueCat keeps a record of each purchase for our accounts and reports, as our data processor. It doesn't decide how the data is used. It receives, only when you make a real purchase: the item, price and currency, purchase time, the store's purchase token, order number or transaction ID, and the store country; your random player ID; device and app basics (platform, operating system version, the game's version, last time you opened the game); and the network address that every internet request carries. No advertising ID or other device ID. RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy-policy">revenuecat.com/privacy-policy</a>.</p>
+  <p>Your random player ID is 32 random characters made by the game when you first tap Buy. It isn't linked to your name, email, phone number or Google account. It is sent with your purchases to Google Play and RevenueCat, so it comes back if you reinstall the game while you still own a one-time purchase (such as No Ads Only, with Restore Purchases in the Shop), or when your phone's own backup restores the game.</p>
+  <p>If you have never bought anything, RevenueCat keeps nothing about you.</p>
 
-  <h3>Refunds and chargebacks</h3>
-  <p>If a purchase is refunded or charged back, what it gave is taken back. On the App Store, refunds are made by Apple, and Apple tells our server about them. Your coins can go below 0, and you earn them back before spending again. A power-up you already used costs 100 coins instead.</p>
-  <ul>
-    <li>After a 2nd refund, the game shows a warning.</li>
-    <li>After a 3rd refund, Shop purchases are blocked on that account. Free play always stays.</li>
-    <li>Refunds within 24 hours of the first one count as one.</li>
-    <li>In extreme cases, and only after we review it, an account may be blocked from playing.</li>
-    <li>Refunds we give ourselves, and Google's automatic refund of a purchase the game couldn't finish, never count against you. Refunds Google starts for fraud do count.</li>
-  </ul>
-  <p>Think we got it wrong? Email us and we will look at your case.</p>
-
-  <h2>Our refund server</h2>
-  <p>To make the refund rules work, the game checks in with our server when it starts and after each purchase. The server runs on Google Firebase, and its database is in Singapore. Only the server can read or write the database.</p>
-
-  <h3>What the game sends</h3>
-  <ul>
-        <li>A random player ID: 32 random characters made by the game. It isn't linked to your name, email, phone number or Google account. It is also attached to your purchases, so it comes back if you reinstall the game while you still own a one-time purchase (such as No Ads Only, with Restore Purchases in the Shop), or when your phone's own backup restores the game.</li>
-    <li>For each purchase: Google's purchase token and order number, or Apple's transaction ID; the item, and what it gave (coins and power-ups).</li>
-    <li>Your coin balance.</li>
-  </ul>
-
-  <h3>What the server keeps</h3>
-  <ul>
-    <li>Your purchases: the order number or transaction ID, the item and what it gave. Google's purchase token is kept only as a one-way fingerprint.</li>
-    <li>Refunds and chargebacks, as the store reports them. Google Play: purchase token, order number, item, purchase and refund times, Google's reason code and who started the refund. App Store: Apple's refund notices (and Apple's list of the refund notices it sent, if one is missed): transaction ID, item, purchase and refund times and Apple's refund reason.</li>
-    <li>A player record, only if you have a refund strike, owe coins or have purchases blocked: when each strike started, the strike count, coins owed (only while your balance is below 0), and whether purchases are blocked. Your player record is deleted automatically once nothing is left in it: no coins owed, no strikes, no block.</li>
-  </ul>
-  <p>If you have never bought anything and owe no coins, our server and RevenueCat keep nothing about you, apart from the server's request logs below.</p>
-
-  <h3>Server logs</h3>
-  <p>Like most servers, ours keeps standard request logs, which include your IP address each time the game checks in. Google Cloud keeps these logs for 30 days.</p>
 
   <h2>Update check</h2>
   <p>To tell you when a newer version of the game is ready (the "Update" card), the game checks for one. On Android, Google Play does this with the game's ID and version number. On iPhone, the game reads the newest version number and the App Store link from our own Firebase settings (Firebase Remote Config), using the game's ID and version number and the random Firebase install ID; nothing else about you is sent.</p>
@@ -100,23 +70,19 @@
   <p>Names, emails, phone numbers, your Apple ID or Google account, precise location, contacts, photos or payment details.</p>
 
   <h2>Where data goes</h2>
-  <p>Our server and its database are in Singapore. Google's services may process data on servers outside Singapore, using Google's own safeguards. Apple's services (App Store purchases, iCloud Backup) may process data outside Singapore, under Apple's own policies. RevenueCat stores data in the United States (Amazon Web Services data centres), under its data processing terms with us.</p>
+  <p>Google's services may process data on servers outside Singapore, using Google's own safeguards. Apple's services (App Store purchases, iCloud Backup) may process data outside Singapore, under Apple's own policies. RevenueCat stores data in the United States (Amazon Web Services data centres), under its data processing terms with us.</p>
 
   <h2>How long we keep it</h2>
   <ul>
     <li>Game progress: on your device, until you delete the game.</li>
     <li>Crash reports: 90 days.</li>
     <li>App statistics: 14 months.</li>
-    <li>Server request logs: 30 days. They can't be deleted for one player, and expire by themselves.</li>
-    <li>Coins owed: only while your balance is below 0.</li>
-    <li>Purchase and refund records: 1 year, then deleted automatically (usually within a day after that). We delete them sooner if you ask.</li>
-    <li>Refund strikes: each strike counts for 1 year from when it happened, then it's deleted automatically (within about a day). If an account is banned, its record is kept while the ban lasts.</li>
     <li>RevenueCat purchase records: while the game is available, so your purchases can be checked and restored, and for as long as tax and accounting laws require.</li>
     <li>Ad data: kept by Google for the periods set in its own policies.</li>
   </ul>
 
   <h2>Keeping data safe</h2>
-  <p>Data sent by the game to our server, to Google's services and to RevenueCat is encrypted in transit. Access to our developer accounts is protected, for example with 2-step verification.</p>
+  <p>Data sent by the game to Google's services and to RevenueCat is encrypted in transit. Access to our developer accounts is protected, for example with 2-step verification.</p>
 
   <h2>Children</h2>
   <p>The game is made for adults (18 and over) and is not made for children under 13. In-app purchases are for adults too: if you're under 18, a parent or guardian needs to make or approve any purchase. We don't knowingly collect personal data from children. If you think a child has given us personal data, contact us and we will delete it.</p>
@@ -126,7 +92,7 @@
 
   <h2 id="your-rights">Your rights</h2>
   <p>Under Singapore's Personal Data Protection Act 2012, and similar laws where you live, you can ask us what personal data we hold about you, and ask us to correct or delete it, or withdraw your consent.</p>
-  <p>To delete your purchase records, email us the order number from your Google Play receipt (it starts with "GPA."), or the Order ID from Apple's receipt email. It finds all your records, and we delete them on our server and at RevenueCat. Players can't see their player ID in the game.</p>
+  <p>To delete your purchase records, email us the order number from your Google Play receipt (it starts with "GPA."), or the Order ID from Apple's receipt email. It finds all your records, and we delete them at RevenueCat. Players can't see their player ID in the game.</p>
   <p>You can also reset or delete your advertising ID in your phone's settings (Android), or turn tracking off for the game (iPhone: Settings → Privacy &amp; Security → Tracking), and uninstall the game to remove the data on your phone.</p>
 
   <h2>Changes to this policy</h2>
