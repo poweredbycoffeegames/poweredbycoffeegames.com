@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How To Chopsticks · Mobile game by Powered by CoffeeGames</title>
-<meta name="description" content="How To Chopsticks is a free mobile game by Powered by CoffeeGames: teach a robot hand to use chopsticks and feed the kid. Play now on Android and iPhone.">
+<meta name="description" content="How To Chopsticks is a free mobile game by Powered by CoffeeGames: teach a robot hand to use chopsticks and feed the kid. Coming soon to Android and iPhone.">
 <link rel="canonical" href="https://poweredbycoffeegames.com/how-to-chopsticks/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Powered by CoffeeGames">
 <meta property="og:title" content="How To Chopsticks · Mobile game by Powered by CoffeeGames">
-<meta property="og:description" content="How To Chopsticks is a free mobile game by Powered by CoffeeGames: teach a robot hand to use chopsticks and feed the kid. Play now on Android and iPhone.">
+<meta property="og:description" content="How To Chopsticks is a free mobile game by Powered by CoffeeGames: teach a robot hand to use chopsticks and feed the kid. Coming soon to Android and iPhone.">
 <meta property="og:url" content="https://poweredbycoffeegames.com/how-to-chopsticks/">
 <meta property="og:image" content="https://poweredbycoffeegames.com/how-to-chopsticks/assets/img/share.png">
 <meta property="og:image:width" content="1200">
@@ -62,6 +62,9 @@ section { scroll-margin-top: 80px; }
 .stores a { display: block; line-height: 0; transition: transform .2s; }
 .stores a:hover { transform: translateY(-2px); }
 .stores img { height: 54px; width: auto; }
+/* plain store labels while the game isn't on the stores (Gem Bites page's style, 15 Dec 2026) */
+.store { display: inline-flex; align-items: center; height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 800; font-size: 16px; color: var(--text);
+  background: rgba(255, 246, 230, .05); border: 2px solid var(--line2); }
 .chip { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; border-radius: 999px; font-size: 13px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
   background: rgba(255, 246, 230, .07); box-shadow: 0 0 0 1px var(--line2) inset; color: var(--muted); }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: #7BE08F; box-shadow: 0 0 0 4px rgba(123, 224, 143, .2); }
@@ -245,15 +248,15 @@ em.hot { font-style: normal; background: linear-gradient(90deg, var(--gold), var
 <header class="nav">
   <a class="brand" href="../"><img src="../assets/logo.svg" alt="Powered by CoffeeGames, home" width="278" height="106"></a>
   <nav aria-label="On this page"><a href="#play">How to play</a><a href="#collect">Collect</a><a href="#places">Places</a><a href="#meet">Characters</a><a href="#see">Watch</a><a href="#parents">Questions</a></nav>
-  <a class="btn btn-small" href="#get">Play now</a>
+  <a class="btn btn-small" href="#get">Coming soon</a>
 </header>
 <main id="top">
 <section class="hero">
   <div class="wrap">
-    <span class="chip"><span class="dot"></span>Out now on Android and iPhone</span>
+    <span class="chip"><span class="dot"></span>Coming soon to Android and iPhone</span>
     <h1>How To <em class="hot">Chopsticks</em></h1>
     <p class="lede">Teach a robot hand to use chopsticks. Pick up the rice, carry it steady, and feed the kid.</p>
-    <p class="stores"><a href="https://play.google.com/store/apps/details?id=com.howtochopsticks.app"><img src="assets/img/badge-google-play.png" alt="Get it on Google Play" width="564" height="168"></a><a href="https://apps.apple.com/app/id6816582939"><img src="assets/img/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a></p>
+    <p class="stores"><span class="store">Google Play</span><span class="store">App Store</span></p>
     <p class="free">Free to play</p>
     <div class="stage">
       <div class="ring" aria-hidden="true"><span class="t" style="--a: 0deg"><span class="f"><span class="disc "><img src="assets/media/how-to-chopsticks-opening-poster.webp" alt=""></span><b>Unbox chopsticks</b></span></span><span class="t" style="--a: 51deg"><span class="f"><span class="disc "><img src="assets/img/unbox-card.webp" alt=""></span><b>Unbox cards</b></span></span><span class="t" style="--a: 103deg"><span class="f"><span class="disc fit"><img src="assets/img/clap-popper.svg" alt=""></span><b>Claps</b></span></span><span class="t" style="--a: 154deg"><span class="f"><span class="disc "><img src="assets/img/garden.webp" alt=""></span><b>Garden</b></span></span><span class="t" style="--a: 206deg"><span class="f"><span class="disc fit"><img src="assets/img/hand-cat-shelf.webp" alt=""></span><b>Hands</b></span></span><span class="t" style="--a: 257deg"><span class="f"><span class="disc "><img src="assets/img/pond-badge.webp" alt=""></span><b>Places</b></span></span><span class="t" style="--a: 309deg"><span class="f"><span class="disc fit"><img src="assets/img/chef-sushi.webp" alt=""></span><b>Characters</b></span></span></div>
@@ -350,9 +353,9 @@ em.hot { font-style: normal; background: linear-gradient(90deg, var(--gold), var
 
 <section class="get" id="get">
   <div class="wrap">
-    <h2><em class="hot">Play now.</em></h2>
+    <h2><em class="hot">Coming soon.</em></h2>
     <p>Free to play on Android and iPhone.</p>
-    <p class="stores"><a href="https://play.google.com/store/apps/details?id=com.howtochopsticks.app"><img src="assets/img/badge-google-play.png" alt="Get it on Google Play" width="564" height="168"></a><a href="https://apps.apple.com/app/id6816582939"><img src="assets/img/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a></p>
+    <p class="stores"><span class="store">Google Play</span><span class="store">App Store</span></p>
   </div>
 </section>
 </main>
@@ -363,7 +366,7 @@ em.hot { font-style: normal; background: linear-gradient(90deg, var(--gold), var
       <div><dt>Phones</dt><dd>Android and iPhone</dd></div>
       <div><dt>Languages</dt><dd>English, <span lang="ja" class="nw">日本語</span>, <span lang="de">Deutsch</span>, <span lang="zh-Hans" class="nw">简体中文</span>, <span lang="zh-Hant" class="nw">繁體中文</span>, <span lang="ko" class="nw">한국어</span></dd></div>
       <div><dt>Price</dt><dd>Free, with in-game purchases</dd></div>
-      <div><dt>Release</dt><dd>Out now</dd></div>
+      <div><dt>Release</dt><dd>Coming soon</dd></div>
     </dl>
     <ul>
       <li><a href="privacy/">Privacy policy</a></li>
