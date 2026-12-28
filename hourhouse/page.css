@@ -1,0 +1,31 @@
+/* Hourhouse's pages: the app's own colours and font (Lexend, SIL OFL 1.1, fonts/OFL-Lexend.txt), light and dark like the app.
+   Every rule lives in this folder; nothing outside hourhouse/ is changed. */
+@font-face { font-family: 'Lexend'; font-weight: 100 900; font-display: swap; src: url(fonts/lexend-latin.woff2) format('woff2'); }
+:root { --bg: #FBF6EE; --card: #FFFFFF; --text: #2E2A33; --muted: #5E5764; --line: #EADFD2; --link: #A43A57; --mint: #5FB89A; --plum: #2E2238; --on-plum: #FBF6EE; --max: 1180px; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg: #171A2B; --card: #22263A; --text: #F3EEE8; --muted: #B9B4C9; --line: #343A54; --link: #F2A0B3; --mint: #8AD6BA; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.7 'Lexend', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; overflow-wrap: anywhere; }
+h1, h2 { font-weight: 600; line-height: 1.2; letter-spacing: -.01em; margin: 0; text-wrap: balance; }
+.nav { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 68px; padding: 0 max(24px, (100% - var(--max)) / 2); background: var(--plum); color: var(--on-plum); }
+.nav img { display: block; height: 38px; width: auto; }
+.nav nav { display: flex; gap: 6px; font-size: 15px; }
+.nav nav a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 12px; text-decoration: none; }
+.nav nav a:hover, .nav nav a[aria-current] { background: rgba(251, 246, 238, .14); }
+main { width: min(720px, 100% - 48px); margin-inline: auto; padding: 56px 0 80px; }
+.app { display: flex; align-items: center; gap: 12px; margin: 0 0 20px; font-weight: 600; font-size: 19px; }
+.app img { width: 52px; height: 52px; border-radius: 14px; }
+h1 { font-size: clamp(32px, 5vw, 46px); }
+.date { margin: 12px 0 32px; color: var(--muted); font-size: 15px; }
+h2 { font-size: 22px; margin: 40px 0 10px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 8px; }
+li::marker { color: var(--mint); }
+main p a, main li a { color: var(--link); text-underline-offset: 3px; }
+.short { margin: 26px 0 8px; padding: 22px 26px 14px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); }
+.short h2 { margin-top: 0; }
+.foot { border-top: 1px solid var(--line); padding: 24px max(24px, (100% - var(--max)) / 2) 36px; color: var(--muted); font-size: 14px; }
+.foot p { margin: 0; }
+:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; border-radius: 6px; }
+@media (max-width: 480px) { .nav { min-height: 60px; padding: 0 16px; } .nav img { height: 32px; } .nav nav { gap: 0; } main { width: calc(100% - 40px); padding-top: 36px; } .short { padding: 20px 20px 10px; } }
